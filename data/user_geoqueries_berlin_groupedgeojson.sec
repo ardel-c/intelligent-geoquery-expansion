@@ -1,0 +1,5625 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "bars near Mitte",
+        "area": "Mitte",
+        "entities": [
+          {
+            "name": "Deichgraf",
+            "coordinates": [
+              13.3521465,
+              52.5398463
+            ]
+          },
+          {
+            "name": "Onkel Emma",
+            "coordinates": [
+              10.5144374,
+              52.260317
+            ]
+          },
+          {
+            "name": "Baßgeige",
+            "coordinates": [
+              10.515244,
+              52.2652852
+            ]
+          },
+          {
+            "name": "La Boum",
+            "coordinates": [
+              12.3740243,
+              51.3266499
+            ]
+          },
+          {
+            "name": "Irish-Pub.Berlin",
+            "coordinates": [
+              13.3566864,
+              52.5431648
+            ]
+          },
+          {
+            "name": "AJZ",
+            "coordinates": [
+              8.5561785,
+              52.0220679
+            ]
+          },
+          {
+            "name": "Cantona",
+            "coordinates": [
+              12.3781836,
+              51.3327667
+            ]
+          },
+          {
+            "name": "Platzhirsch",
+            "coordinates": [
+              8.5313092,
+              52.0300079
+            ]
+          },
+          {
+            "name": "Safrans Bar",
+            "coordinates": [
+              9.7188178,
+              52.374357
+            ]
+          },
+          {
+            "name": "Café Safran",
+            "coordinates": [
+              9.7190232,
+              52.3740517
+            ]
+          },
+          {
+            "name": "FES",
+            "coordinates": [
+              9.485224,
+              51.3150331
+            ]
+          },
+          {
+            "name": "The Shamrock - Irish Pub",
+            "coordinates": [
+              9.4857561,
+              51.3150299
+            ]
+          },
+          {
+            "name": "Lindi",
+            "coordinates": [
+              10.5261081,
+              52.2639631
+            ]
+          },
+          {
+            "name": "The Irish Pub",
+            "coordinates": [
+              9.7339062,
+              52.3784135
+            ]
+          },
+          {
+            "name": "Shakespeare",
+            "coordinates": [
+              9.7497758,
+              52.3733811
+            ]
+          },
+          {
+            "name": "Seequell",
+            "coordinates": [
+              13.3616898,
+              52.5550162
+            ]
+          },
+          {
+            "name": "Three Sixty",
+            "coordinates": [
+              8.5319362,
+              52.0304565
+            ]
+          },
+          {
+            "name": "Klaue",
+            "coordinates": [
+              10.5223997,
+              52.2593573
+            ]
+          },
+          {
+            "name": "Haifischbar",
+            "coordinates": [
+              10.5220564,
+              52.2594872
+            ]
+          },
+          {
+            "name": "Müseumsstübchen",
+            "coordinates": [
+              9.7326828,
+              52.3717806
+            ]
+          },
+          {
+            "name": "Bratröhre",
+            "coordinates": [
+              10.520893,
+              52.2608516
+            ]
+          },
+          {
+            "name": "Zum Eckstoß",
+            "coordinates": [
+              8.5265161,
+              52.0266122
+            ]
+          },
+          {
+            "name": "Altstadt Treff",
+            "coordinates": [
+              10.5306731,
+              52.2618813
+            ]
+          },
+          {
+            "name": "Grotte",
+            "coordinates": [
+              9.7494776,
+              52.3829638
+            ]
+          },
+          {
+            "name": "Magnitor Wächter",
+            "coordinates": [
+              10.531223,
+              52.2617906
+            ]
+          },
+          {
+            "name": "Little Mary's",
+            "coordinates": [
+              8.8084786,
+              53.073148
+            ]
+          },
+          {
+            "name": "Litfass",
+            "coordinates": [
+              8.8203611,
+              53.0728368
+            ]
+          },
+          {
+            "name": "Ramberg Eck",
+            "coordinates": [
+              9.7484776,
+              52.3843621
+            ]
+          },
+          {
+            "name": "sonderBar",
+            "coordinates": [
+              8.5393666,
+              52.0173072
+            ]
+          },
+          {
+            "name": "Spektakel",
+            "coordinates": [
+              9.7497576,
+              52.3849958
+            ]
+          },
+          {
+            "name": "Schnoor-Destille",
+            "coordinates": [
+              8.8091544,
+              53.0723625
+            ]
+          },
+          {
+            "name": "Malenchen",
+            "coordinates": [
+              8.8242441,
+              53.0696924
+            ]
+          },
+          {
+            "name": "Maerz",
+            "coordinates": [
+              8.8234257,
+              53.0716714
+            ]
+          },
+          {
+            "name": "Wiener",
+            "coordinates": [
+              8.8215983,
+              53.0720021
+            ]
+          },
+          {
+            "name": "Studio",
+            "coordinates": [
+              8.8217026,
+              53.0761927
+            ]
+          },
+          {
+            "name": "Dax Bierbörse",
+            "coordinates": [
+              10.5218752,
+              52.2663433
+            ]
+          },
+          {
+            "name": "Engelwirt",
+            "coordinates": [
+              11.4184264,
+              48.7641982
+            ]
+          },
+          {
+            "name": "Hopfen Gärtchen",
+            "coordinates": [
+              10.520528,
+              52.2656759
+            ]
+          },
+          {
+            "name": "Pupasch",
+            "coordinates": [
+              10.5202585,
+              52.2641405
+            ]
+          },
+          {
+            "name": "X-Land",
+            "coordinates": [
+              7.2835266,
+              51.8278006
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "cafes around Kreuzberg",
+        "area": "Kreuzberg",
+        "entities": [
+          {
+            "name": "Bizim Kiez",
+            "coordinates": [
+              13.4435002,
+              52.4980559
+            ]
+          },
+          {
+            "name": "Barcomi's Café & Kaffeerösterei",
+            "coordinates": [
+              13.3935082,
+              52.4890118
+            ]
+          },
+          {
+            "name": "Schönes Café",
+            "coordinates": [
+              13.418062,
+              52.4923642
+            ]
+          },
+          {
+            "name": "Narr-Bar",
+            "coordinates": [
+              13.4203993,
+              52.4931596
+            ]
+          },
+          {
+            "name": "Eve&cat",
+            "coordinates": [
+              13.4295135,
+              52.5006491
+            ]
+          },
+          {
+            "name": "Mr. Minsch",
+            "coordinates": [
+              13.3820141,
+              52.493531
+            ]
+          },
+          {
+            "name": "Cafe brennBar",
+            "coordinates": [
+              13.3990512,
+              52.5077517
+            ]
+          },
+          {
+            "name": "Coffee Cult",
+            "coordinates": [
+              13.3932506,
+              52.4893414
+            ]
+          },
+          {
+            "name": "Jederzeit",
+            "coordinates": [
+              13.392622,
+              52.4894164
+            ]
+          },
+          {
+            "name": "Kiez Vegan",
+            "coordinates": [
+              13.4095085,
+              52.4904781
+            ]
+          },
+          {
+            "name": "Milch & Zucker",
+            "coordinates": [
+              13.4175899,
+              52.5018471
+            ]
+          },
+          {
+            "name": "Cafe Isa Mitz",
+            "coordinates": [
+              13.4335985,
+              52.4984392
+            ]
+          },
+          {
+            "name": "Fourty Years",
+            "coordinates": [
+              13.4273547,
+              52.495706
+            ]
+          },
+          {
+            "name": "Simitdchi",
+            "coordinates": [
+              13.418011,
+              52.499904
+            ]
+          },
+          {
+            "name": "luzia",
+            "coordinates": [
+              13.418271,
+              52.5016751
+            ]
+          },
+          {
+            "name": "ART en chocolat",
+            "coordinates": [
+              13.4169636,
+              52.5023636
+            ]
+          },
+          {
+            "name": "Smyrna Kuruyemis",
+            "coordinates": [
+              13.420052,
+              52.5011789
+            ]
+          },
+          {
+            "name": "Ağrı Efsanesi",
+            "coordinates": [
+              13.4172801,
+              52.4996233
+            ]
+          },
+          {
+            "name": "By Leo",
+            "coordinates": [
+              13.42001,
+              52.5020534
+            ]
+          },
+          {
+            "name": "Cafe Kotti",
+            "coordinates": [
+              13.4181523,
+              52.5001477
+            ]
+          },
+          {
+            "name": "ichorya",
+            "coordinates": [
+              13.4145875,
+              52.5026859
+            ]
+          },
+          {
+            "name": "Café Mori",
+            "coordinates": [
+              13.4284928,
+              52.4983654
+            ]
+          },
+          {
+            "name": "A.Horn",
+            "coordinates": [
+              13.4053992,
+              52.495893
+            ]
+          },
+          {
+            "name": "cuccuma",
+            "coordinates": [
+              13.3943553,
+              52.4905777
+            ]
+          },
+          {
+            "name": "monsieur ibrahim",
+            "coordinates": [
+              13.4112178,
+              52.4913067
+            ]
+          },
+          {
+            "name": "Golightly",
+            "coordinates": [
+              13.3946276,
+              52.4879159
+            ]
+          },
+          {
+            "name": "Casero",
+            "coordinates": [
+              13.4430425,
+              52.5002405
+            ]
+          },
+          {
+            "name": "Cafe an Schlesi",
+            "coordinates": [
+              13.4428293,
+              52.5003458
+            ]
+          },
+          {
+            "name": "Regenbogenfabrik Soli-Café",
+            "coordinates": [
+              13.4268698,
+              52.4955993
+            ]
+          },
+          {
+            "name": "HayHay",
+            "coordinates": [
+              13.4264959,
+              52.4986682
+            ]
+          },
+          {
+            "name": "Kuchenkultur",
+            "coordinates": [
+              13.3829619,
+              52.492664
+            ]
+          },
+          {
+            "name": "Kombrink",
+            "coordinates": [
+              13.415139,
+              52.5040092
+            ]
+          },
+          {
+            "name": "dildile",
+            "coordinates": [
+              13.4152562,
+              52.4930669
+            ]
+          },
+          {
+            "name": "Mephisto",
+            "coordinates": [
+              13.4183887,
+              52.4940938
+            ]
+          },
+          {
+            "name": "Dobedo kleider, kuchen, künste",
+            "coordinates": [
+              13.4184004,
+              52.4935579
+            ]
+          },
+          {
+            "name": "TEE·SALON·IKI",
+            "coordinates": [
+              13.4167548,
+              52.4943854
+            ]
+          },
+          {
+            "name": "Mitterhofer's Tönchen und Lenchen",
+            "coordinates": [
+              13.4174689,
+              52.4929383
+            ]
+          },
+          {
+            "name": "bagel coffee culture",
+            "coordinates": [
+              13.3863191,
+              52.4906157
+            ]
+          },
+          {
+            "name": "Taqueria Florian",
+            "coordinates": [
+              13.4227441,
+              52.5005266
+            ]
+          },
+          {
+            "name": "Chez Michel",
+            "coordinates": [
+              13.4200198,
+              52.5025709
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "restaurants close to Alexanderplatz",
+        "area": "Alexanderplatz",
+        "entities": [
+          {
+            "name": "Kotobuki-Sushi",
+            "coordinates": [
+              13.4111269,
+              52.5226494
+            ]
+          },
+          {
+            "name": "Sapori Italiani",
+            "coordinates": [
+              13.411396,
+              52.5228253
+            ]
+          },
+          {
+            "name": "Burger King",
+            "coordinates": [
+              13.41272,
+              52.5226551
+            ]
+          },
+          {
+            "name": "Currywurst Express",
+            "coordinates": [
+              13.4118911,
+              52.5211976
+            ]
+          },
+          {
+            "name": "Snackexpress",
+            "coordinates": [
+              13.4116322,
+              52.5219124
+            ]
+          },
+          {
+            "name": "döner Inn",
+            "coordinates": [
+              13.4119395,
+              52.5230102
+            ]
+          },
+          {
+            "name": "Coffeeshop Inn",
+            "coordinates": [
+              13.4119902,
+              52.5231367
+            ]
+          },
+          {
+            "name": "Frittenwerk",
+            "coordinates": [
+              13.4125804,
+              52.5227067
+            ]
+          },
+          {
+            "name": "Five Guys",
+            "coordinates": [
+              13.4139972,
+              52.5208533
+            ]
+          },
+          {
+            "name": "OBST inn",
+            "coordinates": [
+              13.4116492,
+              52.5230708
+            ]
+          },
+          {
+            "name": "CURRY 61 Alexanderplatz",
+            "coordinates": [
+              13.4142934,
+              52.5209193
+            ]
+          },
+          {
+            "name": "scoom",
+            "coordinates": [
+              13.4130338,
+              52.5212861
+            ]
+          },
+          {
+            "name": "Curry Inn",
+            "coordinates": [
+              13.4116218,
+              52.5230889
+            ]
+          },
+          {
+            "name": "Cuccis",
+            "coordinates": [
+              13.4111187,
+              52.5216637
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "bookstores in Charlottenburg",
+        "area": "Charlottenburg",
+        "entities": [
+          {
+            "name": "Antiquariat Düwal",
+            "coordinates": [
+              13.3174336,
+              52.5074696
+            ]
+          },
+          {
+            "name": "Miss Marple",
+            "coordinates": [
+              13.310979,
+              52.5074143
+            ]
+          },
+          {
+            "name": "J-Store",
+            "coordinates": [
+              13.311555,
+              52.5062501
+            ]
+          },
+          {
+            "name": "Der 2. Hand Bücherladen",
+            "coordinates": [
+              13.2940808,
+              52.5127151
+            ]
+          },
+          {
+            "name": "Buchhandlung Winter",
+            "coordinates": [
+              13.309448,
+              52.5025335
+            ]
+          },
+          {
+            "name": "Autorenbuchhandlung Berlin",
+            "coordinates": [
+              13.3209973,
+              52.5050987
+            ]
+          },
+          {
+            "name": "Hugendubel",
+            "coordinates": [
+              13.3063063,
+              52.5087048
+            ]
+          },
+          {
+            "name": "LangerBlomqvist",
+            "coordinates": [
+              13.3086688,
+              52.5063997
+            ]
+          },
+          {
+            "name": "Collectio Navalis",
+            "coordinates": [
+              13.3204805,
+              52.5085967
+            ]
+          },
+          {
+            "name": "Hacker und Presting",
+            "coordinates": [
+              13.2972006,
+              52.5050177
+            ]
+          },
+          {
+            "name": "Stodieck's Buchhandlung und Galerie",
+            "coordinates": [
+              13.3064579,
+              52.515599
+            ]
+          },
+          {
+            "name": "Bücherbogen",
+            "coordinates": [
+              13.3217414,
+              52.5050066
+            ]
+          },
+          {
+            "name": "Marga Schoeller Bücherstube",
+            "coordinates": [
+              13.321717,
+              52.5030902
+            ]
+          },
+          {
+            "name": "Thalia",
+            "coordinates": [
+              13.3048832,
+              52.5089079
+            ]
+          },
+          {
+            "name": "Gelikon",
+            "coordinates": [
+              13.2961742,
+              52.5069626
+            ]
+          },
+          {
+            "name": "Taschen Store Berlin",
+            "coordinates": [
+              13.3165942,
+              52.5018285
+            ]
+          },
+          {
+            "name": "Kohlhaas & Company",
+            "coordinates": [
+              13.3268748,
+              52.5020946
+            ]
+          },
+          {
+            "name": "Bauhaus-Shop",
+            "coordinates": [
+              13.3228522,
+              52.5107327
+            ]
+          },
+          {
+            "name": "Hedayat",
+            "coordinates": [
+              13.298193,
+              52.5069533
+            ]
+          },
+          {
+            "name": "Buchhandlung Godolt",
+            "coordinates": [
+              13.2909606,
+              52.5150232
+            ]
+          },
+          {
+            "name": "Hugendubel",
+            "coordinates": [
+              13.3382868,
+              52.5039652
+            ]
+          },
+          {
+            "name": "Rotes Antiquariat und Galerie C. Bartsch",
+            "coordinates": [
+              13.3225194,
+              52.5084311
+            ]
+          },
+          {
+            "name": "Antiquariat Matthias Drummer",
+            "coordinates": [
+              13.3043911,
+              52.5169205
+            ]
+          },
+          {
+            "name": "Schropp",
+            "coordinates": [
+              13.3223594,
+              52.5075096
+            ]
+          },
+          {
+            "name": "Karten Schropp",
+            "coordinates": [
+              13.322373,
+              52.5075505
+            ]
+          },
+          {
+            "name": "Knesebeck Elf",
+            "coordinates": [
+              13.322608,
+              52.509193
+            ]
+          },
+          {
+            "name": "J-Store Annex",
+            "coordinates": [
+              13.3034261,
+              52.506579
+            ]
+          },
+          {
+            "name": "LI-LA",
+            "coordinates": [
+              13.3043827,
+              52.5169885
+            ]
+          },
+          {
+            "name": "Geistesblüten",
+            "coordinates": [
+              13.314471,
+              52.5019949
+            ]
+          },
+          {
+            "name": "Antiquariat",
+            "coordinates": [
+              13.2989603,
+              52.523983
+            ]
+          },
+          {
+            "name": "Modern Graphics",
+            "coordinates": [
+              13.3376069,
+              52.5044254
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "parks near Friedrichshain",
+        "area": "Friedrichshain",
+        "entities": [
+          {
+            "name": "GleisBeet",
+            "coordinates": [
+              13.4462039,
+              52.5093143
+            ]
+          },
+          {
+            "name": "Hauptstadtgarten",
+            "coordinates": [
+              13.4584137,
+              52.5137415
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "supermarkets around Neukölln",
+        "area": "Neukölln",
+        "entities": [
+          {
+            "name": "Orange",
+            "coordinates": [
+              13.4247724,
+              52.4756969
+            ]
+          },
+          {
+            "name": "Hakim Gida",
+            "coordinates": [
+              13.4346275,
+              52.4609503
+            ]
+          },
+          {
+            "name": "Spät-Shop",
+            "coordinates": [
+              13.4403109,
+              52.4673029
+            ]
+          },
+          {
+            "name": "Spätcampus",
+            "coordinates": [
+              13.4351467,
+              52.4860909
+            ]
+          },
+          {
+            "name": "Heimgetränke",
+            "coordinates": [
+              13.4441313,
+              52.4816447
+            ]
+          },
+          {
+            "name": "MiniMarkt",
+            "coordinates": [
+              13.4672291,
+              52.4682342
+            ]
+          },
+          {
+            "name": "laube shop",
+            "coordinates": [
+              13.4409421,
+              52.4825323
+            ]
+          },
+          {
+            "name": "Orient Rösterei",
+            "coordinates": [
+              13.4376011,
+              52.4826695
+            ]
+          },
+          {
+            "name": "Kiezladen",
+            "coordinates": [
+              13.4232443,
+              52.4746512
+            ]
+          },
+          {
+            "name": "small all",
+            "coordinates": [
+              13.430489,
+              52.4879348
+            ]
+          },
+          {
+            "name": "Honigbienchen Späti & Bakery",
+            "coordinates": [
+              13.4375216,
+              52.4875623
+            ]
+          },
+          {
+            "name": "latenight shop",
+            "coordinates": [
+              13.4218188,
+              52.4938895
+            ]
+          },
+          {
+            "name": "Backshop Tabak&Presse",
+            "coordinates": [
+              13.4287783,
+              52.4885157
+            ]
+          },
+          {
+            "name": "Asien Supermarkt Hao Cai Lei",
+            "coordinates": [
+              13.4268834,
+              52.4854176
+            ]
+          },
+          {
+            "name": "I ♥️ Drink's Kiosk",
+            "coordinates": [
+              13.4291663,
+              52.4870859
+            ]
+          },
+          {
+            "name": "Sarikiz Spätkauf 44",
+            "coordinates": [
+              13.4302906,
+              52.4687842
+            ]
+          },
+          {
+            "name": "Azzam Supermarkt",
+            "coordinates": [
+              13.4302019,
+              52.4682986
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.4254726,
+              52.4700074
+            ]
+          },
+          {
+            "name": "Robinhood Store",
+            "coordinates": [
+              13.4270259,
+              52.4884033
+            ]
+          },
+          {
+            "name": "Pyza",
+            "coordinates": [
+              13.4375394,
+              52.4802885
+            ]
+          },
+          {
+            "name": "Gizem",
+            "coordinates": [
+              13.4256815,
+              52.4796484
+            ]
+          },
+          {
+            "name": "Eck Oase",
+            "coordinates": [
+              13.4295163,
+              52.4814436
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.43274,
+              52.4853925
+            ]
+          },
+          {
+            "name": "cebe Werksverkauf",
+            "coordinates": [
+              13.4592904,
+              52.4724586
+            ]
+          },
+          {
+            "name": "Milchhof Mendler",
+            "coordinates": [
+              13.5184591,
+              52.4107485
+            ]
+          },
+          {
+            "name": "Kiosk 23",
+            "coordinates": [
+              13.4279806,
+              52.4848909
+            ]
+          },
+          {
+            "name": "CAN Getränke",
+            "coordinates": [
+              13.4285263,
+              52.4842379
+            ]
+          },
+          {
+            "name": "Späti International",
+            "coordinates": [
+              13.4350101,
+              52.486351
+            ]
+          },
+          {
+            "name": "Trinko Store",
+            "coordinates": [
+              13.4265249,
+              52.4883647
+            ]
+          },
+          {
+            "name": "Antipasto",
+            "coordinates": [
+              13.4337581,
+              52.4638287
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.438672,
+              52.469581
+            ]
+          },
+          {
+            "name": "Kollektiv Bioase",
+            "coordinates": [
+              13.4395206,
+              52.4754348
+            ]
+          },
+          {
+            "name": "Heil Quelle",
+            "coordinates": [
+              13.4307177,
+              52.4868603
+            ]
+          },
+          {
+            "name": "Havin",
+            "coordinates": [
+              13.4305783,
+              52.4861775
+            ]
+          },
+          {
+            "name": "Alpha and Omega International Afro Shop",
+            "coordinates": [
+              13.4263919,
+              52.4881174
+            ]
+          },
+          {
+            "name": "Spätkauf Stadt-Kiosk",
+            "coordinates": [
+              13.4375405,
+              52.4694557
+            ]
+          },
+          {
+            "name": "Azam Getränkeshop Spätkauf",
+            "coordinates": [
+              13.4456029,
+              52.4709529
+            ]
+          },
+          {
+            "name": "Semsur",
+            "coordinates": [
+              13.4315906,
+              52.466622
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "museums in Tiergarten",
+        "area": "Tiergarten",
+        "entities": [
+          {
+            "name": "Gedenkstätte Deutscher Widerstand",
+            "coordinates": [
+              13.3629858,
+              52.5076051
+            ]
+          },
+          {
+            "name": "Schwules Museum *",
+            "coordinates": [
+              13.3582193,
+              52.5042512
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "cinemas near Prenzlauer Berg",
+        "area": "Prenzlauer Berg",
+        "entities": [
+          {
+            "name": "Theater Rambazamba",
+            "coordinates": [
+              13.4136365,
+              52.5399039
+            ]
+          },
+          {
+            "name": "Volksbühne im Prater",
+            "coordinates": [
+              13.4107279,
+              52.5398598
+            ]
+          },
+          {
+            "name": "Ballhaus Ost",
+            "coordinates": [
+              13.4149784,
+              52.5430767
+            ]
+          },
+          {
+            "name": "Theater o.N.",
+            "coordinates": [
+              13.4162235,
+              52.5349848
+            ]
+          },
+          {
+            "name": "bat-Studiotheater",
+            "coordinates": [
+              13.418434,
+              52.5318164
+            ]
+          },
+          {
+            "name": "BühnenRausch",
+            "coordinates": [
+              13.4183206,
+              52.5514416
+            ]
+          },
+          {
+            "name": "Cosmic Comedy Club",
+            "coordinates": [
+              13.410003,
+              52.5298014
+            ]
+          },
+          {
+            "name": "Schaubude Berlin",
+            "coordinates": [
+              13.4389797,
+              52.540836
+            ]
+          },
+          {
+            "name": "Puppentheater Felicio",
+            "coordinates": [
+              13.4120357,
+              52.5505948
+            ]
+          },
+          {
+            "name": "Pfefferberg Theater",
+            "coordinates": [
+              13.411322,
+              52.531674
+            ]
+          },
+          {
+            "name": "Haus der Sinne",
+            "coordinates": [
+              13.4040123,
+              52.5490912
+            ]
+          },
+          {
+            "name": "halle tanzbühne berlin",
+            "coordinates": [
+              13.4072088,
+              52.5405804
+            ]
+          },
+          {
+            "name": "Lichtblick",
+            "coordinates": [
+              13.4077602,
+              52.5364987
+            ]
+          },
+          {
+            "name": "Filmtheater am Friedrichshain",
+            "coordinates": [
+              13.4302735,
+              52.5290306
+            ]
+          },
+          {
+            "name": "Kino Krokodil",
+            "coordinates": [
+              13.4195677,
+              52.5524434
+            ]
+          },
+          {
+            "name": "Kino in der Königstadt",
+            "coordinates": [
+              13.413028,
+              52.5294934
+            ]
+          },
+          {
+            "name": "Colosseum Filmtheater Berlin",
+            "coordinates": [
+              13.4130423,
+              52.5478942
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "nightclubs near Friedrichstraße",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Junction-Bar",
+            "coordinates": [
+              13.3931533,
+              52.4913696
+            ]
+          },
+          {
+            "name": "ASeven Club",
+            "coordinates": [
+              13.4164254,
+              52.5232268
+            ]
+          },
+          {
+            "name": "Matrix",
+            "coordinates": [
+              13.4490212,
+              52.5046782
+            ]
+          },
+          {
+            "name": "Lido",
+            "coordinates": [
+              13.4450748,
+              52.4992172
+            ]
+          },
+          {
+            "name": "Humboldthain Club",
+            "coordinates": [
+              13.3787124,
+              52.5441625
+            ]
+          },
+          {
+            "name": "Narva Lounge",
+            "coordinates": [
+              13.4489112,
+              52.5045582
+            ]
+          },
+          {
+            "name": "Wild at Heart",
+            "coordinates": [
+              13.4310967,
+              52.4974686
+            ]
+          },
+          {
+            "name": "Clärchens Ballhaus",
+            "coordinates": [
+              13.39691,
+              52.5264743
+            ]
+          },
+          {
+            "name": "Sun Chiller Lounge",
+            "coordinates": [
+              13.441495,
+              52.5179462
+            ]
+          },
+          {
+            "name": "Postbahnhof",
+            "coordinates": [
+              13.4363946,
+              52.5086309
+            ]
+          },
+          {
+            "name": "Glashaus",
+            "coordinates": [
+              13.4530728,
+              52.4973833
+            ]
+          },
+          {
+            "name": "Zur Wilden Renate",
+            "coordinates": [
+              13.4653065,
+              52.4973901
+            ]
+          },
+          {
+            "name": "RAW 99",
+            "coordinates": [
+              13.454537,
+              52.5076615
+            ]
+          },
+          {
+            "name": "Berndhain",
+            "coordinates": [
+              13.4560428,
+              52.5091003
+            ]
+          },
+          {
+            "name": "Calabash",
+            "coordinates": [
+              13.4007592,
+              52.5336193
+            ]
+          },
+          {
+            "name": "Sage",
+            "coordinates": [
+              13.4169088,
+              52.5110197
+            ]
+          },
+          {
+            "name": "NBI Club",
+            "coordinates": [
+              13.401179,
+              52.53567
+            ]
+          },
+          {
+            "name": "Kit Kat Club",
+            "coordinates": [
+              13.4169157,
+              52.5112074
+            ]
+          },
+          {
+            "name": "1820",
+            "coordinates": [
+              13.4107036,
+              52.526786
+            ]
+          },
+          {
+            "name": "Insomnia",
+            "coordinates": [
+              13.3860876,
+              52.4655581
+            ]
+          },
+          {
+            "name": "Abgedreht Klub",
+            "coordinates": [
+              13.452579,
+              52.5156316
+            ]
+          },
+          {
+            "name": "K133 Night Lounge",
+            "coordinates": [
+              13.2932442,
+              52.4972653
+            ]
+          },
+          {
+            "name": "Ballhaus Berlin",
+            "coordinates": [
+              13.380294,
+              52.5320796
+            ]
+          },
+          {
+            "name": "Club R8",
+            "coordinates": [
+              13.3899473,
+              52.5161783
+            ]
+          },
+          {
+            "name": "SchwuZ",
+            "coordinates": [
+              13.4337837,
+              52.4794629
+            ]
+          },
+          {
+            "name": "Havanna",
+            "coordinates": [
+              13.3534485,
+              52.4852704
+            ]
+          },
+          {
+            "name": "Huxleys Neue Welt",
+            "coordinates": [
+              13.4217418,
+              52.4864896
+            ]
+          },
+          {
+            "name": "Ritter Butzke",
+            "coordinates": [
+              13.4081361,
+              52.5030121
+            ]
+          },
+          {
+            "name": "Silverwings",
+            "coordinates": [
+              13.390553,
+              52.4835867
+            ]
+          },
+          {
+            "name": "AM to PM",
+            "coordinates": [
+              13.4034635,
+              52.5229379
+            ]
+          },
+          {
+            "name": "Hafenbar",
+            "coordinates": [
+              13.4075481,
+              52.5217615
+            ]
+          },
+          {
+            "name": "Weekend Club",
+            "coordinates": [
+              13.4164231,
+              52.5229029
+            ]
+          },
+          {
+            "name": "Soda Club",
+            "coordinates": [
+              13.4142448,
+              52.5395232
+            ]
+          },
+          {
+            "name": "Tabu",
+            "coordinates": [
+              13.3084909,
+              52.5114893
+            ]
+          },
+          {
+            "name": "BRICKS Club",
+            "coordinates": [
+              13.3932376,
+              52.5121321
+            ]
+          },
+          {
+            "name": "Die Busche",
+            "coordinates": [
+              13.448261,
+              52.503615
+            ]
+          },
+          {
+            "name": "Prince Charles",
+            "coordinates": [
+              13.4087274,
+              52.5032996
+            ]
+          },
+          {
+            "name": "Puro Sky Lounge Berlin",
+            "coordinates": [
+              13.3379413,
+              52.5040556
+            ]
+          },
+          {
+            "name": "Roter Salon",
+            "coordinates": [
+              13.4116224,
+              52.5271131
+            ]
+          },
+          {
+            "name": "Bi Nuu",
+            "coordinates": [
+              13.4414613,
+              52.5007558
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "hotels near Hauptbahnhof",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Messe",
+            "coordinates": [
+              13.2919318,
+              52.5068981
+            ]
+          },
+          {
+            "name": "Jugendgästehaus Falkenberg",
+            "coordinates": [
+              13.5399969,
+              52.5690226
+            ]
+          },
+          {
+            "name": "Insor Berlin",
+            "coordinates": [
+              13.4662965,
+              52.518335
+            ]
+          },
+          {
+            "name": "Pension SASA",
+            "coordinates": [
+              13.4562187,
+              52.4200596
+            ]
+          },
+          {
+            "name": "Pension am Rüdesheimer Platz",
+            "coordinates": [
+              13.3148714,
+              52.4726737
+            ]
+          },
+          {
+            "name": "Kastanien Pension",
+            "coordinates": [
+              13.6094963,
+              52.5156322
+            ]
+          },
+          {
+            "name": "Hotel Pension Cannaletto",
+            "coordinates": [
+              13.3862422,
+              52.4570186
+            ]
+          },
+          {
+            "name": "Gästehaus der Humboldt-Universität zu Berlin",
+            "coordinates": [
+              13.3917772,
+              52.5233353
+            ]
+          },
+          {
+            "name": "Panorama Apartment Berlin City Centre",
+            "coordinates": [
+              13.4050159,
+              52.5222761
+            ]
+          },
+          {
+            "name": "Pension Norwegen",
+            "coordinates": [
+              13.3996832,
+              52.5529055
+            ]
+          },
+          {
+            "name": "Stuttgarter Eck",
+            "coordinates": [
+              13.3022436,
+              52.5055897
+            ]
+          },
+          {
+            "name": "Kurfürst",
+            "coordinates": [
+              13.3195289,
+              52.5008591
+            ]
+          },
+          {
+            "name": "Elba",
+            "coordinates": [
+              13.3190647,
+              52.5003989
+            ]
+          },
+          {
+            "name": "Hotel Stern",
+            "coordinates": [
+              13.3021467,
+              52.5061145
+            ]
+          },
+          {
+            "name": "Ferienwohnung Gerke",
+            "coordinates": [
+              13.2645813,
+              52.4311374
+            ]
+          },
+          {
+            "name": "Apart-Pension Gilka",
+            "coordinates": [
+              13.4285659,
+              52.5371448
+            ]
+          },
+          {
+            "name": "Rheingold",
+            "coordinates": [
+              13.310924,
+              52.4989979
+            ]
+          },
+          {
+            "name": "Alte Dorfaue",
+            "coordinates": [
+              13.3659923,
+              52.4123907
+            ]
+          },
+          {
+            "name": "Zimmervermietung Conrad",
+            "coordinates": [
+              13.5525781,
+              52.5390806
+            ]
+          },
+          {
+            "name": "Insel Rügen",
+            "coordinates": [
+              13.3177904,
+              52.498246
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.4070136,
+              52.5328558
+            ]
+          },
+          {
+            "name": "Smartloft Apartments & Art",
+            "coordinates": [
+              13.406537,
+              52.53236
+            ]
+          },
+          {
+            "name": "Hotel-Pension Waizenegger",
+            "coordinates": [
+              13.3187881,
+              52.5031281
+            ]
+          },
+          {
+            "name": "Visage Appart",
+            "coordinates": [
+              13.3626956,
+              52.4817982
+            ]
+          },
+          {
+            "name": "SETs",
+            "coordinates": [
+              13.3166875,
+              52.5024401
+            ]
+          },
+          {
+            "name": "Zentralverein für das Wohl der Taubstummen in Berlin e.V. (gegründet 1849)",
+            "coordinates": [
+              13.216011,
+              52.6126093
+            ]
+          },
+          {
+            "name": "Agata",
+            "coordinates": [
+              13.1352468,
+              52.5295978
+            ]
+          },
+          {
+            "name": "HCS holiday home",
+            "coordinates": [
+              13.4098781,
+              52.4914891
+            ]
+          },
+          {
+            "name": "Pension Wedding",
+            "coordinates": [
+              13.3670821,
+              52.5510428
+            ]
+          },
+          {
+            "name": "Hotel-Pension am Savignyplatz",
+            "coordinates": [
+              13.3210945,
+              52.5060439
+            ]
+          },
+          {
+            "name": "ApartCity",
+            "coordinates": [
+              13.2760787,
+              52.5098713
+            ]
+          },
+          {
+            "name": "Pension Dorma",
+            "coordinates": [
+              13.3496219,
+              52.4796445
+            ]
+          },
+          {
+            "name": "Gästezimmer Gudrun",
+            "coordinates": [
+              13.319458,
+              52.5032152
+            ]
+          },
+          {
+            "name": "Pension Adlernest",
+            "coordinates": [
+              13.5758759,
+              52.4118107
+            ]
+          },
+          {
+            "name": "Am Seddinsee",
+            "coordinates": [
+              13.6581145,
+              52.3756094
+            ]
+          },
+          {
+            "name": "Villa Kunterbunt",
+            "coordinates": [
+              13.5094682,
+              52.4760089
+            ]
+          },
+          {
+            "name": "Pension Maas",
+            "coordinates": [
+              13.4658712,
+              52.6161148
+            ]
+          },
+          {
+            "name": "Pension Swientek",
+            "coordinates": [
+              13.4608687,
+              52.5580244
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "mosques in Neukölln",
+        "area": "Neukölln",
+        "entities": [
+          {
+            "name": "Freie evangelische Bibel-Baptisten-Gemeinde",
+            "coordinates": [
+              13.44285,
+              52.4759311
+            ]
+          },
+          {
+            "name": "Sri Ganesha Hindu Tempel",
+            "coordinates": [
+              13.4207705,
+              52.4867779
+            ]
+          },
+          {
+            "name": "Gemeindezentrum ev. Kirchengemeinde Rudow",
+            "coordinates": [
+              13.4814178,
+              52.4084661
+            ]
+          },
+          {
+            "name": "Gazi Osman Pasa Moschee eV",
+            "coordinates": [
+              13.445666,
+              52.4718577
+            ]
+          },
+          {
+            "name": "Evangelische Reformierte Bethlehemsgemeinde",
+            "coordinates": [
+              13.4419312,
+              52.4767583
+            ]
+          },
+          {
+            "name": "Hamidiye Camii",
+            "coordinates": [
+              13.4273767,
+              52.4860503
+            ]
+          },
+          {
+            "name": "Alevitischer Kulturverein Berlin e.V. Oniki Imam Yolu/Weg der Zwölf Imame",
+            "coordinates": [
+              13.4388682,
+              52.4784894
+            ]
+          },
+          {
+            "name": "Martin-Luther-King-Kirche",
+            "coordinates": [
+              13.4554551,
+              52.4283802
+            ]
+          },
+          {
+            "name": "Kreuzbergprojekt",
+            "coordinates": [
+              13.4251285,
+              52.4899073
+            ]
+          },
+          {
+            "name": "Al-Torath e.V.",
+            "coordinates": [
+              13.452399,
+              52.4829894
+            ]
+          },
+          {
+            "name": "Tekke-i Kadiriyye Mescidi",
+            "coordinates": [
+              13.4405261,
+              52.4742836
+            ]
+          },
+          {
+            "name": "Baitul Mukarram Masjid e.V.",
+            "coordinates": [
+              13.4211838,
+              52.4787946
+            ]
+          },
+          {
+            "name": "Xhamia Isa Beuy Moschee",
+            "coordinates": [
+              13.4317356,
+              52.4827352
+            ]
+          },
+          {
+            "name": "Neukölln Camii",
+            "coordinates": [
+              13.4293871,
+              52.4715918
+            ]
+          },
+          {
+            "name": "Muradiye Camii - Türkisch-Islamischer Kulturverein e.V.",
+            "coordinates": [
+              13.4240271,
+              52.4905131
+            ]
+          },
+          {
+            "name": "Mimar Sinan Camii",
+            "coordinates": [
+              13.4321418,
+              52.4656222
+            ]
+          },
+          {
+            "name": "Imam Riza Moschee",
+            "coordinates": [
+              13.4290588,
+              52.4817242
+            ]
+          },
+          {
+            "name": "Evangelische Kirchengemeinde Rixdorf",
+            "coordinates": [
+              13.4413119,
+              52.4727133
+            ]
+          },
+          {
+            "name": "Berlin Mesih'in Kilisesi",
+            "coordinates": [
+              13.4427478,
+              52.4759459
+            ]
+          },
+          {
+            "name": "Ditib Berlin Yeni Cami",
+            "coordinates": [
+              13.439441,
+              52.4789941
+            ]
+          },
+          {
+            "name": "Buddhismus in Berlin e.V.",
+            "coordinates": [
+              13.4324713,
+              52.4801734
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "swimming pools around Lichtenberg",
+        "area": "Lichtenberg",
+        "entities": [
+          {
+            "name": "Sporthalle",
+            "coordinates": [
+              11.7236183,
+              50.3793319
+            ]
+          },
+          {
+            "name": "Frauenfitness balance",
+            "coordinates": [
+              13.5345727,
+              52.5106334
+            ]
+          },
+          {
+            "name": "Turnhalle Lichtenberg",
+            "coordinates": [
+              14.2569467,
+              48.3597954
+            ]
+          },
+          {
+            "name": "Praxis für Yoga und Heilung",
+            "coordinates": [
+              7.339311,
+              50.7428636
+            ]
+          },
+          {
+            "name": "Padel Berlin",
+            "coordinates": [
+              13.4740445,
+              52.5077783
+            ]
+          },
+          {
+            "name": "Tio Tio",
+            "coordinates": [
+              13.4733216,
+              52.5041172
+            ]
+          },
+          {
+            "name": "Segelschule Pura Vida",
+            "coordinates": [
+              13.4779791,
+              52.4974864
+            ]
+          },
+          {
+            "name": "Ahoi Ostkreuz",
+            "coordinates": [
+              13.4748493,
+              52.4998916
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "shopping malls in Berlin",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Cladow-Center",
+            "coordinates": [
+              13.1444131,
+              52.4551567
+            ]
+          },
+          {
+            "name": "Nordmeile",
+            "coordinates": [
+              13.3259918,
+              52.6078674
+            ]
+          },
+          {
+            "name": "Springpfuhl-Passage",
+            "coordinates": [
+              13.5401045,
+              52.5267284
+            ]
+          },
+          {
+            "name": "Fennpfuhl-Karree",
+            "coordinates": [
+              13.4717971,
+              52.5287807
+            ]
+          },
+          {
+            "name": "Cherry Hill Plaza",
+            "coordinates": [
+              -72.5478587,
+              44.2240968
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "bus stations in Mitte",
+        "area": "Mitte",
+        "entities": [
+          {
+            "name": "Tiergarten",
+            "coordinates": [
+              13.3364504,
+              52.5143746
+            ]
+          },
+          {
+            "name": "Jannowitzbrücke",
+            "coordinates": [
+              13.4194925,
+              52.5142146
+            ]
+          },
+          {
+            "name": "Delmenhorst",
+            "coordinates": [
+              8.6294626,
+              53.0528092
+            ]
+          },
+          {
+            "name": "Bellevue",
+            "coordinates": [
+              13.3480704,
+              52.519985
+            ]
+          },
+          {
+            "name": "Amrumer Straße",
+            "coordinates": [
+              13.3501546,
+              52.5423332
+            ]
+          },
+          {
+            "name": "Beusselstraße",
+            "coordinates": [
+              13.3293873,
+              52.5344077
+            ]
+          },
+          {
+            "name": "Jannowitzbrücke",
+            "coordinates": [
+              13.4181732,
+              52.5153554
+            ]
+          },
+          {
+            "name": "Berlin Alexanderplatz",
+            "coordinates": [
+              13.4110794,
+              52.5214574
+            ]
+          },
+          {
+            "name": "Brandenburger Tor",
+            "coordinates": [
+              13.3818418,
+              52.5164415
+            ]
+          },
+          {
+            "name": "Ludwigshafen (Rhein) Hauptbahnhof",
+            "coordinates": [
+              8.4341483,
+              49.4775595
+            ]
+          },
+          {
+            "name": "Kassel Hauptbahnhof",
+            "coordinates": [
+              9.4896007,
+              51.3183386
+            ]
+          },
+          {
+            "name": "Doventorsteinweg",
+            "coordinates": [
+              8.7995324,
+              53.084599
+            ]
+          },
+          {
+            "name": "Gladbeck Ost",
+            "coordinates": [
+              6.9947055,
+              51.5756952
+            ]
+          },
+          {
+            "name": "Delmenhorst Süd",
+            "coordinates": [
+              8.6407313,
+              53.0482602
+            ]
+          },
+          {
+            "name": "Sieker",
+            "coordinates": [
+              8.5580375,
+              52.0051326
+            ]
+          },
+          {
+            "name": "Delmenhorst Bahnhof/ZOB",
+            "coordinates": [
+              8.6296992,
+              53.0522777
+            ]
+          },
+          {
+            "name": "Berliner Platz",
+            "coordinates": [
+              8.4507817,
+              49.4801545
+            ]
+          },
+          {
+            "name": "Braunschweig Hauptbahnhof",
+            "coordinates": [
+              10.5403354,
+              52.2521444
+            ]
+          },
+          {
+            "name": "Leipzig Hauptbahnhof",
+            "coordinates": [
+              12.3830858,
+              51.3465518
+            ]
+          },
+          {
+            "name": "Berlin Gesundbrunnen",
+            "coordinates": [
+              13.3902169,
+              52.5486453
+            ]
+          },
+          {
+            "name": "Berlin Friedrichstraße",
+            "coordinates": [
+              13.3869884,
+              52.5201744
+            ]
+          },
+          {
+            "name": "Wedding",
+            "coordinates": [
+              13.3669996,
+              52.5427866
+            ]
+          },
+          {
+            "name": "Metzgerturm",
+            "coordinates": [
+              9.9936245,
+              48.3954547
+            ]
+          },
+          {
+            "name": "Gesundbrunnen",
+            "coordinates": [
+              13.3900758,
+              52.5491748
+            ]
+          },
+          {
+            "name": "Ratingen Ost",
+            "coordinates": [
+              6.863633,
+              51.2953
+            ]
+          },
+          {
+            "name": "Ulm Hauptbahnhof",
+            "coordinates": [
+              9.9826024,
+              48.3994159
+            ]
+          },
+          {
+            "name": "Rosenthaler Platz",
+            "coordinates": [
+              13.4011206,
+              52.5298999
+            ]
+          },
+          {
+            "name": "Seebäderkaje",
+            "coordinates": [
+              8.570303,
+              53.5430663
+            ]
+          },
+          {
+            "name": "Berliner Dom",
+            "coordinates": [
+              13.4004694,
+              52.5200995
+            ]
+          },
+          {
+            "name": "Bielefeld Hauptbahnhof",
+            "coordinates": [
+              8.5327135,
+              52.0293323
+            ]
+          },
+          {
+            "name": "Bielefeld Ost",
+            "coordinates": [
+              8.5592813,
+              52.0239811
+            ]
+          },
+          {
+            "name": "Nordbahnhof",
+            "coordinates": [
+              13.3878392,
+              52.5322749
+            ]
+          },
+          {
+            "name": "Leipzig Markt",
+            "coordinates": [
+              12.3745806,
+              51.340615
+            ]
+          },
+          {
+            "name": "Oranienburger Straße",
+            "coordinates": [
+              13.3930145,
+              52.5252246
+            ]
+          },
+          {
+            "name": "Berlin Hauptbahnhof (tief)",
+            "coordinates": [
+              13.369861,
+              52.5246361
+            ]
+          },
+          {
+            "name": "Gesundbrunnen",
+            "coordinates": [
+              13.3883057,
+              52.5488223
+            ]
+          },
+          {
+            "name": "Humboldthain",
+            "coordinates": [
+              13.3794684,
+              52.5449517
+            ]
+          },
+          {
+            "name": "Wedding",
+            "coordinates": [
+              13.3650375,
+              52.5430625
+            ]
+          },
+          {
+            "name": "Hannover Hauptbahnhof",
+            "coordinates": [
+              9.7416533,
+              52.3769504
+            ]
+          },
+          {
+            "name": "Weserbahnhof, Anleger 13",
+            "coordinates": [
+              8.7900744,
+              53.0808356
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "train stations in Berlin",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Tiergarten",
+            "coordinates": [
+              13.3364504,
+              52.5143746
+            ]
+          },
+          {
+            "name": "Westend",
+            "coordinates": [
+              13.2844201,
+              52.5180135
+            ]
+          },
+          {
+            "name": "Wannsee",
+            "coordinates": [
+              13.1798077,
+              52.4214071
+            ]
+          },
+          {
+            "name": "Pichelsberg",
+            "coordinates": [
+              13.2276304,
+              52.5101503
+            ]
+          },
+          {
+            "name": "Grunewald",
+            "coordinates": [
+              13.2610104,
+              52.4882479
+            ]
+          },
+          {
+            "name": "Berlin Zoologischer Garten",
+            "coordinates": [
+              13.3325608,
+              52.5074342
+            ]
+          },
+          {
+            "name": "Ruhleben",
+            "coordinates": [
+              13.2414191,
+              52.5256744
+            ]
+          },
+          {
+            "name": "Karow",
+            "coordinates": [
+              13.4694647,
+              52.6152148
+            ]
+          },
+          {
+            "name": "Amrumer Straße",
+            "coordinates": [
+              13.3501546,
+              52.5423332
+            ]
+          },
+          {
+            "name": "Zoologischer Garten",
+            "coordinates": [
+              13.3330236,
+              52.5058669
+            ]
+          },
+          {
+            "name": "Kurfürstendamm",
+            "coordinates": [
+              13.3314365,
+              52.5038223
+            ]
+          },
+          {
+            "name": "Güntzelstraße",
+            "coordinates": [
+              13.3310064,
+              52.4920843
+            ]
+          },
+          {
+            "name": "Berliner Straße",
+            "coordinates": [
+              13.3310103,
+              52.4873298
+            ]
+          },
+          {
+            "name": "Friedrich-Wilhelm-Platz",
+            "coordinates": [
+              13.3287301,
+              52.4721217
+            ]
+          },
+          {
+            "name": "Walther-Schreiber-Platz",
+            "coordinates": [
+              13.3282601,
+              52.4653254
+            ]
+          },
+          {
+            "name": "Schloßstraße",
+            "coordinates": [
+              13.3250946,
+              52.461481
+            ]
+          },
+          {
+            "name": "Rathaus Steglitz",
+            "coordinates": [
+              13.3209344,
+              52.4567983
+            ]
+          },
+          {
+            "name": "Beusselstraße",
+            "coordinates": [
+              13.3293873,
+              52.5344077
+            ]
+          },
+          {
+            "name": "Theodor-Heuss-Platz",
+            "coordinates": [
+              13.2722217,
+              52.5099869
+            ]
+          },
+          {
+            "name": "Neu-Westend",
+            "coordinates": [
+              13.2592357,
+              52.5162154
+            ]
+          },
+          {
+            "name": "Deutsche Oper",
+            "coordinates": [
+              13.3105328,
+              52.511837
+            ]
+          },
+          {
+            "name": "Ernst-Reuter-Platz",
+            "coordinates": [
+              13.3221613,
+              52.5118853
+            ]
+          },
+          {
+            "name": "Lindauer Allee",
+            "coordinates": [
+              13.3384251,
+              52.5754161
+            ]
+          },
+          {
+            "name": "Jannowitzbrücke",
+            "coordinates": [
+              13.4181732,
+              52.5153554
+            ]
+          },
+          {
+            "name": "Innsbrucker Platz",
+            "coordinates": [
+              13.3436736,
+              52.478987
+            ]
+          },
+          {
+            "name": "Rummelsburg",
+            "coordinates": [
+              13.478367,
+              52.501288
+            ]
+          },
+          {
+            "name": "Berlin-Lichtenberg",
+            "coordinates": [
+              13.4961404,
+              52.5097832
+            ]
+          },
+          {
+            "name": "Bayerischer Platz",
+            "coordinates": [
+              13.3405436,
+              52.4885755
+            ]
+          },
+          {
+            "name": "Marzahn",
+            "coordinates": [
+              13.5413545,
+              52.5436548
+            ]
+          },
+          {
+            "name": "Wuhletal",
+            "coordinates": [
+              13.5752134,
+              52.5126122
+            ]
+          },
+          {
+            "name": "Mahlsdorf",
+            "coordinates": [
+              13.6104126,
+              52.5120903
+            ]
+          },
+          {
+            "name": "Hohenschönhausen",
+            "coordinates": [
+              13.5124988,
+              52.5662755
+            ]
+          },
+          {
+            "name": "Wartenberg",
+            "coordinates": [
+              13.5038322,
+              52.572982
+            ]
+          },
+          {
+            "name": "Marienfelde",
+            "coordinates": [
+              13.3746844,
+              52.4242122
+            ]
+          },
+          {
+            "name": "Hermannstraße",
+            "coordinates": [
+              13.4314659,
+              52.4672622
+            ]
+          },
+          {
+            "name": "Bismarckstraße",
+            "coordinates": [
+              13.3052393,
+              52.5115148
+            ]
+          },
+          {
+            "name": "Richard-Wagner-Platz",
+            "coordinates": [
+              13.306588,
+              52.517387
+            ]
+          },
+          {
+            "name": "Eisenacher Straße",
+            "coordinates": [
+              13.3501694,
+              52.4895529
+            ]
+          },
+          {
+            "name": "Rathaus Reinickendorf",
+            "coordinates": [
+              13.3259254,
+              52.5883733
+            ]
+          },
+          {
+            "name": "Südstern",
+            "coordinates": [
+              13.4076671,
+              52.4892983
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "historic monuments in Berlin",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Konrad Zuse",
+            "coordinates": [
+              13.3472206,
+              52.5227738
+            ]
+          },
+          {
+            "name": "Luftbrückendenkmal",
+            "coordinates": [
+              13.3874049,
+              52.484135
+            ]
+          },
+          {
+            "name": "Zentralpunkt Rauenberg",
+            "coordinates": [
+              13.3663165,
+              52.4519109
+            ]
+          },
+          {
+            "name": "Gedenkstele Luisenstädtische Kirche",
+            "coordinates": [
+              13.4071659,
+              52.509005
+            ]
+          },
+          {
+            "name": "Weltfriedensglocke",
+            "coordinates": [
+              13.4340243,
+              52.5268544
+            ]
+          },
+          {
+            "name": "Feuerleitturm",
+            "coordinates": [
+              13.3871557,
+              52.5442976
+            ]
+          },
+          {
+            "name": "Denkmal für die Maueropfer in Berlin-Treptow",
+            "coordinates": [
+              13.4710965,
+              52.4766639
+            ]
+          },
+          {
+            "name": "Zentrale Gedenkstätte für die Opfer von Krieg und Gewaltherrschaft",
+            "coordinates": [
+              13.3955447,
+              52.5178828
+            ]
+          },
+          {
+            "name": "Schiller-Denkmal",
+            "coordinates": [
+              13.3926475,
+              52.5136361
+            ]
+          },
+          {
+            "name": "Büste Karl Marx",
+            "coordinates": [
+              13.4290639,
+              52.5179684
+            ]
+          },
+          {
+            "name": "Denkmal zur Erinnerung an die Bücherverbrennung",
+            "coordinates": [
+              13.3939216,
+              52.5165045
+            ]
+          },
+          {
+            "name": "Eiskeller",
+            "coordinates": [
+              13.1332601,
+              52.5843726
+            ]
+          },
+          {
+            "name": "Friedrich II. von Preußen",
+            "coordinates": [
+              13.4344452,
+              52.5258147
+            ]
+          },
+          {
+            "name": "Otto von Bismarck",
+            "coordinates": [
+              13.3497493,
+              52.5158896
+            ]
+          },
+          {
+            "name": "Studentendorf Schlachtensee",
+            "coordinates": [
+              13.2152545,
+              52.429144
+            ]
+          },
+          {
+            "name": "Arbeiterdurchgangslager in Berlin-Wilhelmshagen",
+            "coordinates": [
+              13.720619,
+              52.4384947
+            ]
+          },
+          {
+            "name": "Block der Frauen",
+            "coordinates": [
+              13.4050723,
+              52.5210717
+            ]
+          },
+          {
+            "name": "Karl-Liebknecht-Denkmal",
+            "coordinates": [
+              13.3412768,
+              52.5124602
+            ]
+          },
+          {
+            "name": "Rosa-Luxemburg-Denkmal",
+            "coordinates": [
+              13.3433631,
+              52.5089257
+            ]
+          },
+          {
+            "name": "Rousseau-Säule",
+            "coordinates": [
+              13.3578677,
+              52.5123281
+            ]
+          },
+          {
+            "name": "Königin Luise",
+            "coordinates": [
+              13.3645501,
+              52.5108044
+            ]
+          },
+          {
+            "name": "Beethoven-Haydn-Mozart-Denkmal",
+            "coordinates": [
+              13.370336,
+              52.5137454
+            ]
+          },
+          {
+            "name": "Kriegerdenkmal für die Gefallenen des Ersten Weltkrieges",
+            "coordinates": [
+              13.2874114,
+              52.4581871
+            ]
+          },
+          {
+            "name": "Gedenkstein Sinti und Roma",
+            "coordinates": [
+              13.5436539,
+              52.5489016
+            ]
+          },
+          {
+            "name": "Albrecht von Roon",
+            "coordinates": [
+              13.3491608,
+              52.5153179
+            ]
+          },
+          {
+            "name": "Helmuth Karl Bernhard von Moltke",
+            "coordinates": [
+              13.350644,
+              52.5154443
+            ]
+          },
+          {
+            "name": "Johann Wolfgang von Goethe",
+            "coordinates": [
+              13.3763737,
+              52.5137982
+            ]
+          },
+          {
+            "name": "Sowjetischer Soldat",
+            "coordinates": [
+              13.3719345,
+              52.5166193
+            ]
+          },
+          {
+            "name": "Lortzing-Denkmal",
+            "coordinates": [
+              13.3575364,
+              52.5128161
+            ]
+          },
+          {
+            "name": "Sowjetisches Ehrenmal",
+            "coordinates": [
+              13.4956102,
+              52.6354784
+            ]
+          },
+          {
+            "name": "Otto-Lilienthal-Denkmal",
+            "coordinates": [
+              13.3164947,
+              52.433647
+            ]
+          },
+          {
+            "name": "Gedenkort: Widerstandskämpfer 20 Jul 1944",
+            "coordinates": [
+              13.3677995,
+              52.4900694
+            ]
+          },
+          {
+            "name": "Konfuzius",
+            "coordinates": [
+              13.5770788,
+              52.5368705
+            ]
+          },
+          {
+            "name": "Denkmal für die Opfer des Nationalsozialismus",
+            "coordinates": [
+              13.324021,
+              52.5901614
+            ]
+          },
+          {
+            "name": "Gedenkstätte für die Interbrigadisten im Spanischen Bürgerkrieg",
+            "coordinates": [
+              13.4297346,
+              52.5260248
+            ]
+          },
+          {
+            "name": "Christian Beuth",
+            "coordinates": [
+              13.3987168,
+              52.5166435
+            ]
+          },
+          {
+            "name": "Albrecht Thaer",
+            "coordinates": [
+              13.3984825,
+              52.5165968
+            ]
+          },
+          {
+            "name": "Karl Friedrich Schinkel",
+            "coordinates": [
+              13.398629,
+              52.5165565
+            ]
+          },
+          {
+            "name": "Peter Joseph Lenné",
+            "coordinates": [
+              13.3514784,
+              52.5451538
+            ]
+          },
+          {
+            "name": "Nationaldenkmal für die Befreiungskriege",
+            "coordinates": [
+              13.3814783,
+              52.4876488
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "fitness centres near Mitte",
+        "area": "Mitte",
+        "entities": [
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              9.7253938,
+              52.3759205
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              9.7495507,
+              52.3758945
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              6.8602828,
+              51.2981693
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              9.4910222,
+              51.3137321
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              7.589912,
+              50.3503864
+            ]
+          },
+          {
+            "name": "Bodystreet",
+            "coordinates": [
+              12.3907348,
+              51.3383745
+            ]
+          },
+          {
+            "name": "Rocket Station",
+            "coordinates": [
+              13.350192,
+              52.532929
+            ]
+          },
+          {
+            "name": "Yoga Studio",
+            "coordinates": [
+              9.4991754,
+              51.3156315
+            ]
+          },
+          {
+            "name": "Fitness First",
+            "coordinates": [
+              12.3750043,
+              51.3387894
+            ]
+          },
+          {
+            "name": "Fitbox",
+            "coordinates": [
+              13.333241,
+              52.5267655
+            ]
+          },
+          {
+            "name": "Holmes Place",
+            "coordinates": [
+              13.3908216,
+              52.5123998
+            ]
+          },
+          {
+            "name": "McFit",
+            "coordinates": [
+              12.3932935,
+              51.3363123
+            ]
+          },
+          {
+            "name": "SuperFit",
+            "coordinates": [
+              13.4160003,
+              52.5186131
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              9.9889056,
+              48.4054775
+            ]
+          },
+          {
+            "name": "McFit",
+            "coordinates": [
+              13.3604139,
+              52.5537674
+            ]
+          },
+          {
+            "name": "Fitness First",
+            "coordinates": [
+              10.5326924,
+              52.2505012
+            ]
+          },
+          {
+            "name": "Fit T9 Frauenfitness",
+            "coordinates": [
+              13.354639,
+              52.5492489
+            ]
+          },
+          {
+            "name": "John & Jane's Soulbase",
+            "coordinates": [
+              13.4031487,
+              52.5277833
+            ]
+          },
+          {
+            "name": "Neadzbeats",
+            "coordinates": [
+              8.5245693,
+              52.0233727
+            ]
+          },
+          {
+            "name": "Fit T9 Premiumclub",
+            "coordinates": [
+              14.3317494,
+              51.7576229
+            ]
+          },
+          {
+            "name": "Fitbox",
+            "coordinates": [
+              8.5315462,
+              52.0230902
+            ]
+          },
+          {
+            "name": "Try2Fly",
+            "coordinates": [
+              11.423013,
+              48.7623236
+            ]
+          },
+          {
+            "name": "McFit",
+            "coordinates": [
+              13.34569,
+              52.5248857
+            ]
+          },
+          {
+            "name": "Rocycle Berlin Mitte",
+            "coordinates": [
+              13.4095226,
+              52.528312
+            ]
+          },
+          {
+            "name": "Körperformen",
+            "coordinates": [
+              13.3990861,
+              52.5349746
+            ]
+          },
+          {
+            "name": "EasyFitness",
+            "coordinates": [
+              10.5220125,
+              52.265522
+            ]
+          },
+          {
+            "name": "Pole Sport Studio Berlin",
+            "coordinates": [
+              13.3347642,
+              52.5306804
+            ]
+          },
+          {
+            "name": "Kieser Training",
+            "coordinates": [
+              13.3805488,
+              52.5277244
+            ]
+          },
+          {
+            "name": "EasyFitness",
+            "coordinates": [
+              9.7437995,
+              52.3797899
+            ]
+          },
+          {
+            "name": "Fitbox",
+            "coordinates": [
+              10.5281608,
+              52.2584985
+            ]
+          },
+          {
+            "name": "Ebene 2 Fitness",
+            "coordinates": [
+              8.5764024,
+              53.5439471
+            ]
+          },
+          {
+            "name": "Studio Pilates28",
+            "coordinates": [
+              9.4913451,
+              51.3111591
+            ]
+          },
+          {
+            "name": "GETIMPULSE",
+            "coordinates": [
+              8.5305224,
+              52.0191567
+            ]
+          },
+          {
+            "name": "Yoga-Vidya Zentrum Kassel",
+            "coordinates": [
+              9.4983516,
+              51.3151812
+            ]
+          },
+          {
+            "name": "Cleverfit",
+            "coordinates": [
+              8.6296722,
+              53.054384
+            ]
+          },
+          {
+            "name": "25minutes",
+            "coordinates": [
+              8.5320255,
+              52.0187925
+            ]
+          },
+          {
+            "name": "Yoga Vidya",
+            "coordinates": [
+              8.8108275,
+              53.0805608
+            ]
+          },
+          {
+            "name": "Körperformen",
+            "coordinates": [
+              9.4906154,
+              51.3145394
+            ]
+          },
+          {
+            "name": "Crossfit Grenzgänger",
+            "coordinates": [
+              13.3870103,
+              52.52648
+            ]
+          },
+          {
+            "name": "CrossFit",
+            "coordinates": [
+              13.3672762,
+              52.5308414
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "guest houses around Friedrichstraße",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Messe",
+            "coordinates": [
+              13.2919318,
+              52.5068981
+            ]
+          },
+          {
+            "name": "Jugendgästehaus Falkenberg",
+            "coordinates": [
+              13.5399969,
+              52.5690226
+            ]
+          },
+          {
+            "name": "Insor Berlin",
+            "coordinates": [
+              13.4662965,
+              52.518335
+            ]
+          },
+          {
+            "name": "Pension SASA",
+            "coordinates": [
+              13.4562187,
+              52.4200596
+            ]
+          },
+          {
+            "name": "Pension am Rüdesheimer Platz",
+            "coordinates": [
+              13.3148714,
+              52.4726737
+            ]
+          },
+          {
+            "name": "Kastanien Pension",
+            "coordinates": [
+              13.6094963,
+              52.5156322
+            ]
+          },
+          {
+            "name": "Hotel Pension Cannaletto",
+            "coordinates": [
+              13.3862422,
+              52.4570186
+            ]
+          },
+          {
+            "name": "Gästehaus der Humboldt-Universität zu Berlin",
+            "coordinates": [
+              13.3917772,
+              52.5233353
+            ]
+          },
+          {
+            "name": "Panorama Apartment Berlin City Centre",
+            "coordinates": [
+              13.4050159,
+              52.5222761
+            ]
+          },
+          {
+            "name": "Pension Norwegen",
+            "coordinates": [
+              13.3996832,
+              52.5529055
+            ]
+          },
+          {
+            "name": "Stuttgarter Eck",
+            "coordinates": [
+              13.3022436,
+              52.5055897
+            ]
+          },
+          {
+            "name": "Kurfürst",
+            "coordinates": [
+              13.3195289,
+              52.5008591
+            ]
+          },
+          {
+            "name": "Elba",
+            "coordinates": [
+              13.3190647,
+              52.5003989
+            ]
+          },
+          {
+            "name": "Hotel Stern",
+            "coordinates": [
+              13.3021467,
+              52.5061145
+            ]
+          },
+          {
+            "name": "Ferienwohnung Gerke",
+            "coordinates": [
+              13.2645813,
+              52.4311374
+            ]
+          },
+          {
+            "name": "Apart-Pension Gilka",
+            "coordinates": [
+              13.4285659,
+              52.5371448
+            ]
+          },
+          {
+            "name": "Rheingold",
+            "coordinates": [
+              13.310924,
+              52.4989979
+            ]
+          },
+          {
+            "name": "Alte Dorfaue",
+            "coordinates": [
+              13.3659923,
+              52.4123907
+            ]
+          },
+          {
+            "name": "Zimmervermietung Conrad",
+            "coordinates": [
+              13.5525781,
+              52.5390806
+            ]
+          },
+          {
+            "name": "Insel Rügen",
+            "coordinates": [
+              13.3177904,
+              52.498246
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.4070136,
+              52.5328558
+            ]
+          },
+          {
+            "name": "Smartloft Apartments & Art",
+            "coordinates": [
+              13.406537,
+              52.53236
+            ]
+          },
+          {
+            "name": "Hotel-Pension Waizenegger",
+            "coordinates": [
+              13.3187881,
+              52.5031281
+            ]
+          },
+          {
+            "name": "Visage Appart",
+            "coordinates": [
+              13.3626956,
+              52.4817982
+            ]
+          },
+          {
+            "name": "SETs",
+            "coordinates": [
+              13.3166875,
+              52.5024401
+            ]
+          },
+          {
+            "name": "Zentralverein für das Wohl der Taubstummen in Berlin e.V. (gegründet 1849)",
+            "coordinates": [
+              13.216011,
+              52.6126093
+            ]
+          },
+          {
+            "name": "Agata",
+            "coordinates": [
+              13.1352468,
+              52.5295978
+            ]
+          },
+          {
+            "name": "HCS holiday home",
+            "coordinates": [
+              13.4098781,
+              52.4914891
+            ]
+          },
+          {
+            "name": "Pension Wedding",
+            "coordinates": [
+              13.3670821,
+              52.5510428
+            ]
+          },
+          {
+            "name": "Hotel-Pension am Savignyplatz",
+            "coordinates": [
+              13.3210945,
+              52.5060439
+            ]
+          },
+          {
+            "name": "ApartCity",
+            "coordinates": [
+              13.2760787,
+              52.5098713
+            ]
+          },
+          {
+            "name": "Pension Dorma",
+            "coordinates": [
+              13.3496219,
+              52.4796445
+            ]
+          },
+          {
+            "name": "Gästezimmer Gudrun",
+            "coordinates": [
+              13.319458,
+              52.5032152
+            ]
+          },
+          {
+            "name": "Pension Adlernest",
+            "coordinates": [
+              13.5758759,
+              52.4118107
+            ]
+          },
+          {
+            "name": "Am Seddinsee",
+            "coordinates": [
+              13.6581145,
+              52.3756094
+            ]
+          },
+          {
+            "name": "Villa Kunterbunt",
+            "coordinates": [
+              13.5094682,
+              52.4760089
+            ]
+          },
+          {
+            "name": "Pension Maas",
+            "coordinates": [
+              13.4658712,
+              52.6161148
+            ]
+          },
+          {
+            "name": "Pension Swientek",
+            "coordinates": [
+              13.4608687,
+              52.5580244
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "bars in Friedrichshain",
+        "area": "Friedrichshain",
+        "entities": [
+          {
+            "name": "Geronimo",
+            "coordinates": [
+              13.4663943,
+              52.5058484
+            ]
+          },
+          {
+            "name": "Rockcafé Halford",
+            "coordinates": [
+              13.4617297,
+              52.512183
+            ]
+          },
+          {
+            "name": "Paule's Metal Eck",
+            "coordinates": [
+              13.4568209,
+              52.5106855
+            ]
+          },
+          {
+            "name": "Salamas Bar",
+            "coordinates": [
+              13.4596231,
+              52.5143396
+            ]
+          },
+          {
+            "name": "Lolly-Pub",
+            "coordinates": [
+              13.4656186,
+              52.5179397
+            ]
+          },
+          {
+            "name": "Feuermelder",
+            "coordinates": [
+              13.4603525,
+              52.510094
+            ]
+          },
+          {
+            "name": "loge.",
+            "coordinates": [
+              13.4660501,
+              52.5136836
+            ]
+          },
+          {
+            "name": "K9",
+            "coordinates": [
+              13.4666469,
+              52.5136974
+            ]
+          },
+          {
+            "name": "Budike",
+            "coordinates": [
+              13.4519782,
+              52.5251899
+            ]
+          },
+          {
+            "name": "Eberty Treff",
+            "coordinates": [
+              13.4518343,
+              52.5260175
+            ]
+          },
+          {
+            "name": "Drittes Ohr",
+            "coordinates": [
+              13.4529113,
+              52.5219305
+            ]
+          },
+          {
+            "name": "Zum Friedrichshainer",
+            "coordinates": [
+              13.4474575,
+              52.5254904
+            ]
+          },
+          {
+            "name": "Pk Bar",
+            "coordinates": [
+              13.4604415,
+              52.5136056
+            ]
+          },
+          {
+            "name": "Krass böser Wolf",
+            "coordinates": [
+              13.464541,
+              52.4976209
+            ]
+          },
+          {
+            "name": "Glühlampe",
+            "coordinates": [
+              13.4538112,
+              52.5038936
+            ]
+          },
+          {
+            "name": "Sieben",
+            "coordinates": [
+              13.4670107,
+              52.5053446
+            ]
+          },
+          {
+            "name": "Tonart",
+            "coordinates": [
+              13.4669576,
+              52.5054451
+            ]
+          },
+          {
+            "name": "Dachkammer",
+            "coordinates": [
+              13.4570096,
+              52.5111267
+            ]
+          },
+          {
+            "name": "Stadtteilladen Zielona Góra",
+            "coordinates": [
+              13.4595298,
+              52.5114491
+            ]
+          },
+          {
+            "name": "Abstand",
+            "coordinates": [
+              13.4641926,
+              52.5166542
+            ]
+          },
+          {
+            "name": "ZGK",
+            "coordinates": [
+              13.4641154,
+              52.5128122
+            ]
+          },
+          {
+            "name": "Supamolly",
+            "coordinates": [
+              13.4713447,
+              52.5104475
+            ]
+          },
+          {
+            "name": "Zimt und Zunder",
+            "coordinates": [
+              13.4689703,
+              52.5185157
+            ]
+          },
+          {
+            "name": "Neue Zukunft Ostkreuz",
+            "coordinates": [
+              13.4658621,
+              52.4974597
+            ]
+          },
+          {
+            "name": "Avalon",
+            "coordinates": [
+              13.4727386,
+              52.5122617
+            ]
+          },
+          {
+            "name": "Zum Igel",
+            "coordinates": [
+              13.4752513,
+              52.5120523
+            ]
+          },
+          {
+            "name": "Fischladen",
+            "coordinates": [
+              13.4619369,
+              52.5170566
+            ]
+          },
+          {
+            "name": "Krüger Eck",
+            "coordinates": [
+              13.4680338,
+              52.509529
+            ]
+          },
+          {
+            "name": "Degendorff",
+            "coordinates": [
+              13.451997,
+              52.5192012
+            ]
+          },
+          {
+            "name": "mini.mal",
+            "coordinates": [
+              13.4639097,
+              52.5164827
+            ]
+          },
+          {
+            "name": "Victoria Stadler",
+            "coordinates": [
+              13.470557,
+              52.5061937
+            ]
+          },
+          {
+            "name": "Style",
+            "coordinates": [
+              13.4365934,
+              52.5115283
+            ]
+          },
+          {
+            "name": "Panenka",
+            "coordinates": [
+              13.4696129,
+              52.511705
+            ]
+          },
+          {
+            "name": "Die Tagung",
+            "coordinates": [
+              13.4583601,
+              52.5095037
+            ]
+          },
+          {
+            "name": "Fargo",
+            "coordinates": [
+              13.4600447,
+              52.5113472
+            ]
+          },
+          {
+            "name": "Place Clichy",
+            "coordinates": [
+              13.4552056,
+              52.5084046
+            ]
+          },
+          {
+            "name": "Kadterschmiede",
+            "coordinates": [
+              13.4580211,
+              52.5179905
+            ]
+          },
+          {
+            "name": "Artliners",
+            "coordinates": [
+              13.4610093,
+              52.5114153
+            ]
+          },
+          {
+            "name": "Hops & Barley",
+            "coordinates": [
+              13.4606232,
+              52.5089471
+            ]
+          },
+          {
+            "name": "Bariton",
+            "coordinates": [
+              13.463958,
+              52.5112556
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "cafes around Wedding",
+        "area": "Wedding",
+        "entities": [
+          {
+            "name": "Coffee Star",
+            "coordinates": [
+              13.3563426,
+              52.5476798
+            ]
+          },
+          {
+            "name": "Fedora",
+            "coordinates": [
+              13.3580798,
+              52.5472409
+            ]
+          },
+          {
+            "name": "Göttlich essen & trinken",
+            "coordinates": [
+              13.3574263,
+              52.5419608
+            ]
+          },
+          {
+            "name": "Raz",
+            "coordinates": [
+              13.3633758,
+              52.5434493
+            ]
+          },
+          {
+            "name": "Œuf",
+            "coordinates": [
+              13.3691344,
+              52.5450226
+            ]
+          },
+          {
+            "name": "Golden Bäcker & Eis Café",
+            "coordinates": [
+              13.3661352,
+              52.5531634
+            ]
+          },
+          {
+            "name": "Karadeniz Lokali",
+            "coordinates": [
+              13.3622806,
+              52.5521179
+            ]
+          },
+          {
+            "name": "Motte",
+            "coordinates": [
+              13.3619093,
+              52.5495968
+            ]
+          },
+          {
+            "name": "Multi-Kult8 Café",
+            "coordinates": [
+              13.3612195,
+              52.5491323
+            ]
+          },
+          {
+            "name": "Sechs fünf",
+            "coordinates": [
+              13.3559595,
+              52.5479045
+            ]
+          },
+          {
+            "name": "Café Largo",
+            "coordinates": [
+              13.3594236,
+              52.5506121
+            ]
+          },
+          {
+            "name": "Yesil Çam",
+            "coordinates": [
+              13.3616136,
+              52.545705
+            ]
+          },
+          {
+            "name": "Barcode",
+            "coordinates": [
+              13.3626109,
+              52.546648
+            ]
+          },
+          {
+            "name": "Café Bades",
+            "coordinates": [
+              13.3638833,
+              52.5474409
+            ]
+          },
+          {
+            "name": "Internet & Telecafe",
+            "coordinates": [
+              13.3666409,
+              52.5520232
+            ]
+          },
+          {
+            "name": "Hak Bäckerei",
+            "coordinates": [
+              13.3661306,
+              52.5520042
+            ]
+          },
+          {
+            "name": "Dazwischen",
+            "coordinates": [
+              13.3506764,
+              52.5415936
+            ]
+          },
+          {
+            "name": "Café Zwei Freunde",
+            "coordinates": [
+              13.3565383,
+              52.5394405
+            ]
+          },
+          {
+            "name": "Coruba Dream",
+            "coordinates": [
+              13.357451,
+              52.5408872
+            ]
+          },
+          {
+            "name": "Auf der Suche nach dem verlorenen Glück",
+            "coordinates": [
+              13.3611113,
+              52.5490597
+            ]
+          },
+          {
+            "name": "Mon Reve",
+            "coordinates": [
+              13.3641848,
+              52.5432713
+            ]
+          },
+          {
+            "name": "Spazio",
+            "coordinates": [
+              13.3508558,
+              52.5414197
+            ]
+          },
+          {
+            "name": "NoLe",
+            "coordinates": [
+              13.3563747,
+              52.5419122
+            ]
+          },
+          {
+            "name": "Rudolfs im Gästehaus",
+            "coordinates": [
+              13.339221,
+              52.5429448
+            ]
+          },
+          {
+            "name": "Cafeteria-Nord",
+            "coordinates": [
+              13.3439501,
+              52.5425837
+            ]
+          },
+          {
+            "name": "Café Mandelzweig",
+            "coordinates": [
+              13.349232,
+              52.5494104
+            ]
+          },
+          {
+            "name": "Amrumer Frühstückshaus",
+            "coordinates": [
+              13.3483832,
+              52.5412496
+            ]
+          },
+          {
+            "name": "Eiskult Wedding",
+            "coordinates": [
+              13.3494011,
+              52.5405022
+            ]
+          },
+          {
+            "name": "Rudolfs im Forum",
+            "coordinates": [
+              13.3402886,
+              52.5411515
+            ]
+          },
+          {
+            "name": "Art-In-Caffé",
+            "coordinates": [
+              13.3498825,
+              52.5469933
+            ]
+          },
+          {
+            "name": "Morgenmuffel",
+            "coordinates": [
+              13.3457554,
+              52.550019
+            ]
+          },
+          {
+            "name": "Flop Cafe",
+            "coordinates": [
+              13.3411784,
+              52.5551324
+            ]
+          },
+          {
+            "name": "Çarik Kuruyemiş & Cafe",
+            "coordinates": [
+              13.353569,
+              52.5498065
+            ]
+          },
+          {
+            "name": "Cafe Tee Stube",
+            "coordinates": [
+              13.3489468,
+              52.5501691
+            ]
+          },
+          {
+            "name": "Salon Cafebar 63",
+            "coordinates": [
+              13.3583304,
+              52.5461691
+            ]
+          },
+          {
+            "name": "Café Appetito",
+            "coordinates": [
+              13.3643885,
+              52.5499546
+            ]
+          },
+          {
+            "name": "Heli",
+            "coordinates": [
+              13.3508029,
+              52.5408784
+            ]
+          },
+          {
+            "name": "Snack Corner",
+            "coordinates": [
+              13.342387,
+              52.5413805
+            ]
+          },
+          {
+            "name": "Blessing 66",
+            "coordinates": [
+              13.360672,
+              52.5446822
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "supermarkets near Alexanderplatz",
+        "area": "Alexanderplatz",
+        "entities": [
+          {
+            "name": "Go Asia",
+            "coordinates": [
+              13.4123665,
+              52.5227661
+            ]
+          },
+          {
+            "name": "Denns BioMarkt",
+            "coordinates": [
+              13.4139182,
+              52.5208173
+            ]
+          },
+          {
+            "name": "The 25 Hours Store",
+            "coordinates": [
+              13.4149964,
+              52.5218797
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "parks in Berlin",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Berlin Park",
+            "coordinates": [
+              -74.9384983,
+              39.7876151
+            ]
+          },
+          {
+            "name": "Stephen Decatur Monument",
+            "coordinates": [
+              -75.2122879,
+              38.3209995
+            ]
+          },
+          {
+            "name": "Silver Lake State Access Area",
+            "coordinates": [
+              -72.7705683,
+              41.5843192
+            ]
+          },
+          {
+            "name": "Kensington Atlantic State Fishing Hatchery",
+            "coordinates": [
+              -72.7958704,
+              41.5858049
+            ]
+          },
+          {
+            "name": "Griswold Park",
+            "coordinates": [
+              -72.7862089,
+              41.6373212
+            ]
+          },
+          {
+            "name": "Großer Tiergarten",
+            "coordinates": [
+              13.3567585,
+              52.5153345
+            ]
+          },
+          {
+            "name": "Liegewiese",
+            "coordinates": [
+              13.3827595,
+              52.5462418
+            ]
+          },
+          {
+            "name": "Britzer Baumblüte",
+            "coordinates": [
+              13.4421722,
+              52.4457757
+            ]
+          },
+          {
+            "name": "Naturgarten wachsenlassen",
+            "coordinates": [
+              13.3621493,
+              52.5039711
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "hotels near Prenzlauer Berg",
+        "area": "Prenzlauer Berg",
+        "entities": [
+          {
+            "name": "Pension Norwegen",
+            "coordinates": [
+              13.3996832,
+              52.5529055
+            ]
+          },
+          {
+            "name": "Apart-Pension Gilka",
+            "coordinates": [
+              13.4285659,
+              52.5371448
+            ]
+          },
+          {
+            "name": "Spätkauf",
+            "coordinates": [
+              13.4070136,
+              52.5328558
+            ]
+          },
+          {
+            "name": "Smartloft Apartments & Art",
+            "coordinates": [
+              13.406537,
+              52.53236
+            ]
+          },
+          {
+            "name": "Over Night",
+            "coordinates": [
+              13.408688,
+              52.5528292
+            ]
+          },
+          {
+            "name": "Pension Absolut Berlin",
+            "coordinates": [
+              13.4181236,
+              52.5512229
+            ]
+          },
+          {
+            "name": "Intervarko",
+            "coordinates": [
+              13.4253271,
+              52.530221
+            ]
+          },
+          {
+            "name": "Stadtkloster Segen",
+            "coordinates": [
+              13.4119892,
+              52.5361921
+            ]
+          },
+          {
+            "name": "Pension Prenzlberg",
+            "coordinates": [
+              13.4266662,
+              52.5380249
+            ]
+          },
+          {
+            "name": "Pension \"Peter's Service\"",
+            "coordinates": [
+              13.4282919,
+              52.5373367
+            ]
+          },
+          {
+            "name": "Corner Hostel",
+            "coordinates": [
+              13.4059557,
+              52.5535624
+            ]
+          },
+          {
+            "name": "Frosch-Hostel",
+            "coordinates": [
+              13.405401,
+              52.5510043
+            ]
+          },
+          {
+            "name": "Lette 'm Sleep",
+            "coordinates": [
+              13.4187217,
+              52.5436232
+            ]
+          },
+          {
+            "name": "Flow",
+            "coordinates": [
+              13.412173,
+              52.5445427
+            ]
+          },
+          {
+            "name": "Pension Mädchenkammer",
+            "coordinates": [
+              13.40741,
+              52.530561
+            ]
+          },
+          {
+            "name": "Central",
+            "coordinates": [
+              13.4386484,
+              52.5430116
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "restaurants in Charlottenburg",
+        "area": "Charlottenburg",
+        "entities": [
+          {
+            "name": "KFC",
+            "coordinates": [
+              13.337072,
+              52.504856
+            ]
+          },
+          {
+            "name": "Abu Alnar Grill",
+            "coordinates": [
+              13.3077721,
+              52.5067896
+            ]
+          },
+          {
+            "name": "Anni Kitchen",
+            "coordinates": [
+              13.32624,
+              52.52195
+            ]
+          },
+          {
+            "name": "Dalinji",
+            "coordinates": [
+              13.2965362,
+              52.5295556
+            ]
+          },
+          {
+            "name": "McDonald's",
+            "coordinates": [
+              13.3369649,
+              52.5045012
+            ]
+          },
+          {
+            "name": "China Pfanne",
+            "coordinates": [
+              13.307374,
+              52.5051372
+            ]
+          },
+          {
+            "name": "CoffeeCake&Food",
+            "coordinates": [
+              13.3259985,
+              52.5219055
+            ]
+          },
+          {
+            "name": "The little Bangkok in Berlin",
+            "coordinates": [
+              13.3272162,
+              52.5221139
+            ]
+          },
+          {
+            "name": "Bier's Mini 7",
+            "coordinates": [
+              13.3305178,
+              52.5055145
+            ]
+          },
+          {
+            "name": "Bier's Kudamm 195",
+            "coordinates": [
+              13.3187969,
+              52.5010809
+            ]
+          },
+          {
+            "name": "Yuppis",
+            "coordinates": [
+              13.3057733,
+              52.5102915
+            ]
+          },
+          {
+            "name": "Zaddy's",
+            "coordinates": [
+              13.3364255,
+              52.5039868
+            ]
+          },
+          {
+            "name": "Tasty Döner 63",
+            "coordinates": [
+              13.3073812,
+              52.5050521
+            ]
+          },
+          {
+            "name": "Viet's",
+            "coordinates": [
+              13.3076315,
+              52.5042276
+            ]
+          },
+          {
+            "name": "Leckere Mahlzeit",
+            "coordinates": [
+              13.3076799,
+              52.5040945
+            ]
+          },
+          {
+            "name": "Sing-Le",
+            "coordinates": [
+              13.3146831,
+              52.5100042
+            ]
+          },
+          {
+            "name": "Falafel",
+            "coordinates": [
+              13.3071026,
+              52.5068253
+            ]
+          },
+          {
+            "name": "Currystation-36",
+            "coordinates": [
+              13.3151586,
+              52.5150045
+            ]
+          },
+          {
+            "name": "DöPi 19",
+            "coordinates": [
+              13.2937033,
+              52.5163021
+            ]
+          },
+          {
+            "name": "XL Döner Sophie",
+            "coordinates": [
+              13.2968903,
+              52.5118772
+            ]
+          },
+          {
+            "name": "Perserwich",
+            "coordinates": [
+              13.3001719,
+              52.5177251
+            ]
+          },
+          {
+            "name": "Manhattan Burger",
+            "coordinates": [
+              13.2973125,
+              52.5130645
+            ]
+          },
+          {
+            "name": "China Thai Imbiss",
+            "coordinates": [
+              13.3053035,
+              52.5181292
+            ]
+          },
+          {
+            "name": "Lily Burger",
+            "coordinates": [
+              13.2974817,
+              52.5120352
+            ]
+          },
+          {
+            "name": "Steinofen Pizza",
+            "coordinates": [
+              13.3048823,
+              52.512365
+            ]
+          },
+          {
+            "name": "Falafel",
+            "coordinates": [
+              13.3048644,
+              52.5124436
+            ]
+          },
+          {
+            "name": "Saveur de Bánh Mì",
+            "coordinates": [
+              13.3284844,
+              52.5053054
+            ]
+          },
+          {
+            "name": "Atom-Saftbar",
+            "coordinates": [
+              13.3060124,
+              52.5096044
+            ]
+          },
+          {
+            "name": "Ali Döner",
+            "coordinates": [
+              13.3020701,
+              52.5065062
+            ]
+          },
+          {
+            "name": "Mao Master",
+            "coordinates": [
+              13.3100082,
+              52.5066569
+            ]
+          },
+          {
+            "name": "Vietnam Imbiss",
+            "coordinates": [
+              13.2979972,
+              52.5011841
+            ]
+          },
+          {
+            "name": "Lale",
+            "coordinates": [
+              13.3072703,
+              52.517489
+            ]
+          },
+          {
+            "name": "By Ali",
+            "coordinates": [
+              13.3144502,
+              52.5064184
+            ]
+          },
+          {
+            "name": "Schlemmer Pylon",
+            "coordinates": [
+              13.3375322,
+              52.5034274
+            ]
+          },
+          {
+            "name": "Medi-Tat",
+            "coordinates": [
+              13.3054467,
+              52.5255491
+            ]
+          },
+          {
+            "name": "TEOS Kebap",
+            "coordinates": [
+              13.2833464,
+              52.5062604
+            ]
+          },
+          {
+            "name": "Anatolische Küche",
+            "coordinates": [
+              13.3221544,
+              52.5209683
+            ]
+          },
+          {
+            "name": "OverSlize",
+            "coordinates": [
+              13.3129269,
+              52.5031768
+            ]
+          },
+          {
+            "name": "Dürümcü Baba",
+            "coordinates": [
+              13.3332718,
+              52.506103
+            ]
+          },
+          {
+            "name": "Salomon Bagels",
+            "coordinates": [
+              13.330959,
+              52.5023301
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "fast food near Neukölln",
+        "area": "Neukölln",
+        "entities": [
+          {
+            "name": "Shaan",
+            "coordinates": [
+              13.4468535,
+              52.4739548
+            ]
+          },
+          {
+            "name": "Restaurant Louis",
+            "coordinates": [
+              13.4452803,
+              52.4743381
+            ]
+          },
+          {
+            "name": "Britzer Mühle",
+            "coordinates": [
+              13.4346212,
+              52.4322035
+            ]
+          },
+          {
+            "name": "Schloss Britz",
+            "coordinates": [
+              13.4377895,
+              52.4468121
+            ]
+          },
+          {
+            "name": "mausi.",
+            "coordinates": [
+              13.4469517,
+              52.474763
+            ]
+          },
+          {
+            "name": "Restaurant Villa Rixdorf",
+            "coordinates": [
+              13.4447503,
+              52.4742277
+            ]
+          },
+          {
+            "name": "Sorrel",
+            "coordinates": [
+              13.4338383,
+              52.4900553
+            ]
+          },
+          {
+            "name": "Life Berlin",
+            "coordinates": [
+              13.4331113,
+              52.4917372
+            ]
+          },
+          {
+            "name": "Yasmin Alsham",
+            "coordinates": [
+              13.4396896,
+              52.4750273
+            ]
+          },
+          {
+            "name": "Balgaran 2",
+            "coordinates": [
+              13.4424151,
+              52.4651626
+            ]
+          },
+          {
+            "name": "El Toro",
+            "coordinates": [
+              13.4374342,
+              52.4566984
+            ]
+          },
+          {
+            "name": "Mona Mia",
+            "coordinates": [
+              13.4456038,
+              52.4612374
+            ]
+          },
+          {
+            "name": "Zerhosh",
+            "coordinates": [
+              13.4341134,
+              52.4640182
+            ]
+          },
+          {
+            "name": "manno-o-salwa",
+            "coordinates": [
+              13.4418133,
+              52.4700297
+            ]
+          },
+          {
+            "name": "Taverna Argo",
+            "coordinates": [
+              13.4474894,
+              52.4585746
+            ]
+          },
+          {
+            "name": "Afro-Base",
+            "coordinates": [
+              13.4509184,
+              52.454845
+            ]
+          },
+          {
+            "name": "Villa Fellini",
+            "coordinates": [
+              13.4592066,
+              52.4407417
+            ]
+          },
+          {
+            "name": "Santa Lucia",
+            "coordinates": [
+              13.4854959,
+              52.4238137
+            ]
+          },
+          {
+            "name": "Annhi Food",
+            "coordinates": [
+              13.4417032,
+              52.470614
+            ]
+          },
+          {
+            "name": "Il Nuovo",
+            "coordinates": [
+              13.4626701,
+              52.4373884
+            ]
+          },
+          {
+            "name": "SuBo Club",
+            "coordinates": [
+              13.436535,
+              52.4670789
+            ]
+          },
+          {
+            "name": "Taverna Olympia",
+            "coordinates": [
+              13.4212943,
+              52.4672469
+            ]
+          },
+          {
+            "name": "Steakrestaurant Rivado",
+            "coordinates": [
+              13.4215367,
+              52.4133986
+            ]
+          },
+          {
+            "name": "Trattoria RetroGusto",
+            "coordinates": [
+              13.4215254,
+              52.4144675
+            ]
+          },
+          {
+            "name": "Der Berliner",
+            "coordinates": [
+              13.4344472,
+              52.4630606
+            ]
+          },
+          {
+            "name": "Café & Restaurant OHA",
+            "coordinates": [
+              13.4434219,
+              52.4802644
+            ]
+          },
+          {
+            "name": "19:77",
+            "coordinates": [
+              13.4430471,
+              52.4824529
+            ]
+          },
+          {
+            "name": "Taverna Odysseus",
+            "coordinates": [
+              13.4277676,
+              52.4924787
+            ]
+          },
+          {
+            "name": "Pho Phan",
+            "coordinates": [
+              13.4326075,
+              52.4656864
+            ]
+          },
+          {
+            "name": "Ammazza che Pizza",
+            "coordinates": [
+              13.4273747,
+              52.4935693
+            ]
+          },
+          {
+            "name": "Yame Numnums Sushi",
+            "coordinates": [
+              13.4281585,
+              52.4919717
+            ]
+          },
+          {
+            "name": "Gazzo",
+            "coordinates": [
+              13.4258819,
+              52.4912144
+            ]
+          },
+          {
+            "name": "Kotti Dang",
+            "coordinates": [
+              13.4245113,
+              52.4900743
+            ]
+          },
+          {
+            "name": "Majhe Wale",
+            "coordinates": [
+              13.4709336,
+              52.415518
+            ]
+          },
+          {
+            "name": "Al-Safa",
+            "coordinates": [
+              13.4362034,
+              52.4838577
+            ]
+          },
+          {
+            "name": "Restaurant Kyjiw",
+            "coordinates": [
+              13.4390359,
+              52.4813229
+            ]
+          },
+          {
+            "name": "Diodata",
+            "coordinates": [
+              13.4459295,
+              52.4376592
+            ]
+          },
+          {
+            "name": "Vorwerck",
+            "coordinates": [
+              13.4394756,
+              52.4775747
+            ]
+          },
+          {
+            "name": "Trattoria di Benni",
+            "coordinates": [
+              13.4362432,
+              52.4233415
+            ]
+          },
+          {
+            "name": "Zum Hufeisen",
+            "coordinates": [
+              13.4495784,
+              52.4480874
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "cinemas around Tiergarten",
+        "area": "Tiergarten",
+        "entities": [
+          {
+            "name": "Stage Theater am Potsdamer Platz",
+            "coordinates": [
+              13.3721193,
+              52.5072208
+            ]
+          },
+          {
+            "name": "Sternberg - Theater in der Spielbank",
+            "coordinates": [
+              13.372025,
+              52.5078995
+            ]
+          },
+          {
+            "name": "Wintergarten Varieté",
+            "coordinates": [
+              13.364582,
+              52.5021802
+            ]
+          },
+          {
+            "name": "Stage Bluemax Theater",
+            "coordinates": [
+              13.3733397,
+              52.506926
+            ]
+          },
+          {
+            "name": "Komödie am Kurfürstendamm",
+            "coordinates": [
+              13.3721099,
+              52.5074693
+            ]
+          },
+          {
+            "name": "CinemaxX",
+            "coordinates": [
+              13.3737448,
+              52.5086444
+            ]
+          },
+          {
+            "name": "Sommerkino Kulturforum",
+            "coordinates": [
+              13.3671829,
+              52.5087879
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "churches in Kreuzberg",
+        "area": "Kreuzberg",
+        "entities": [
+          {
+            "name": "Kirchhof Jerusalem und Neue Kirche I, II und III",
+            "coordinates": [
+              13.390379,
+              52.495182
+            ]
+          },
+          {
+            "name": "Evangelisch Freikirchliche Gemeinde Kreuzberg",
+            "coordinates": [
+              13.3936149,
+              52.4889329
+            ]
+          },
+          {
+            "name": "Inssan-Moschee",
+            "coordinates": [
+              13.4012798,
+              52.4981271
+            ]
+          },
+          {
+            "name": "Buddhistisches Tor Berlin",
+            "coordinates": [
+              13.4125654,
+              52.4925385
+            ]
+          },
+          {
+            "name": "International Zen Temple",
+            "coordinates": [
+              13.4216124,
+              52.5008249
+            ]
+          },
+          {
+            "name": "Islamisches Kulturzentrum der Bosniaken in Berlin",
+            "coordinates": [
+              13.4183984,
+              52.5008178
+            ]
+          },
+          {
+            "name": "Zentralmoschee",
+            "coordinates": [
+              13.4283306,
+              52.4983623
+            ]
+          },
+          {
+            "name": "Neuapostolische Kirche",
+            "coordinates": [
+              13.3895642,
+              52.4940136
+            ]
+          },
+          {
+            "name": "Deutsch-libanesische Al-Balagh e.V.",
+            "coordinates": [
+              13.4434141,
+              52.5000169
+            ]
+          },
+          {
+            "name": "Orhan Gazi Camii",
+            "coordinates": [
+              13.3850921,
+              52.4965099
+            ]
+          },
+          {
+            "name": "Saddleback Berlin",
+            "coordinates": [
+              13.3909919,
+              52.5075981
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "museums near Charlottenburg",
+        "area": "Charlottenburg",
+        "entities": [
+          {
+            "name": "Keramik-Museum Berlin",
+            "coordinates": [
+              13.304034,
+              52.5171949
+            ]
+          },
+          {
+            "name": "Das Verborgene Museum",
+            "coordinates": [
+              13.3184593,
+              52.5080398
+            ]
+          },
+          {
+            "name": "Werkbund Berlin",
+            "coordinates": [
+              13.3184486,
+              52.5090606
+            ]
+          },
+          {
+            "name": "Ausstellungen in der Kleinen Orangerie am Schloss Charlottenburg",
+            "coordinates": [
+              13.2936163,
+              52.5199022
+            ]
+          },
+          {
+            "name": "C/O Berlin",
+            "coordinates": [
+              13.3306266,
+              52.5065947
+            ]
+          },
+          {
+            "name": "Helmut Newton Foundation",
+            "coordinates": [
+              13.3320045,
+              52.5080191
+            ]
+          },
+          {
+            "name": "Polyrama",
+            "coordinates": [
+              13.3058261,
+              52.5057864
+            ]
+          },
+          {
+            "name": "Gipsformerei",
+            "coordinates": [
+              13.2862663,
+              52.5192079
+            ]
+          },
+          {
+            "name": "Sammlung Scharf-Gerstenberg",
+            "coordinates": [
+              13.2971723,
+              52.5192239
+            ]
+          },
+          {
+            "name": "Abguss-Sammlung Antiker Plastik",
+            "coordinates": [
+              13.2975972,
+              52.5188495
+            ]
+          },
+          {
+            "name": "Architekturmuseum",
+            "coordinates": [
+              13.3238223,
+              52.5136141
+            ]
+          },
+          {
+            "name": "Käthe-Kollwitz-Museum Berlin",
+            "coordinates": [
+              13.2920498,
+              52.5205542
+            ]
+          },
+          {
+            "name": "Schloss Charlottenburg",
+            "coordinates": [
+              13.2958372,
+              52.5209193
+            ]
+          },
+          {
+            "name": "Paradox Museum",
+            "coordinates": [
+              13.3373083,
+              52.5055188
+            ]
+          },
+          {
+            "name": "Deutsches Design Museum",
+            "coordinates": [
+              13.3258475,
+              52.5042678
+            ]
+          },
+          {
+            "name": "Werkstatt Exilmuseum",
+            "coordinates": [
+              13.3269358,
+              52.5016997
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "monuments in Mitte",
+        "area": "Mitte",
+        "entities": [
+          {
+            "name": "Konrad Zuse",
+            "coordinates": [
+              13.3472206,
+              52.5227738
+            ]
+          },
+          {
+            "name": "Gauß-Denkmal",
+            "coordinates": [
+              10.5226352,
+              52.2719679
+            ]
+          },
+          {
+            "name": "2000 Jahre Christentum",
+            "coordinates": [
+              10.5247672,
+              52.2649723
+            ]
+          },
+          {
+            "name": "Franz-Abt-Denkmal",
+            "coordinates": [
+              10.5320912,
+              52.2664031
+            ]
+          },
+          {
+            "name": "Gedenkstele Luisenstädtische Kirche",
+            "coordinates": [
+              13.4071659,
+              52.509005
+            ]
+          },
+          {
+            "name": "Lessing-Denkmal",
+            "coordinates": [
+              10.523993,
+              52.2591345
+            ]
+          },
+          {
+            "name": "Herzog Karl Wilhelm Ferdinand von Braunschweig",
+            "coordinates": [
+              10.5271622,
+              52.2636951
+            ]
+          },
+          {
+            "name": "Herzog Friedrich Wilhelm",
+            "coordinates": [
+              10.5269138,
+              52.2631888
+            ]
+          },
+          {
+            "name": "Feuerleitturm",
+            "coordinates": [
+              13.3871557,
+              52.5442976
+            ]
+          },
+          {
+            "name": "Zentrale Gedenkstätte für die Opfer von Krieg und Gewaltherrschaft",
+            "coordinates": [
+              13.3955447,
+              52.5178828
+            ]
+          },
+          {
+            "name": "Schiller-Denkmal",
+            "coordinates": [
+              13.3926475,
+              52.5136361
+            ]
+          },
+          {
+            "name": "Denkmal zur Erinnerung an die Bücherverbrennung",
+            "coordinates": [
+              13.3939216,
+              52.5165045
+            ]
+          },
+          {
+            "name": "Neues Bach-Denkmal",
+            "coordinates": [
+              12.3726196,
+              51.3391198
+            ]
+          },
+          {
+            "name": "Goethedenkmal",
+            "coordinates": [
+              12.3756973,
+              51.3403847
+            ]
+          },
+          {
+            "name": "Portikus",
+            "coordinates": [
+              10.5235884,
+              52.2523596
+            ]
+          },
+          {
+            "name": "Otto von Bismarck",
+            "coordinates": [
+              13.3497493,
+              52.5158896
+            ]
+          },
+          {
+            "name": "Burckhardtdenkmal",
+            "coordinates": [
+              9.7574257,
+              52.3799277
+            ]
+          },
+          {
+            "name": "Königinnendenkmal",
+            "coordinates": [
+              9.757206,
+              52.382282
+            ]
+          },
+          {
+            "name": "Fabeltier",
+            "coordinates": [
+              9.7601123,
+              52.3877654
+            ]
+          },
+          {
+            "name": "Kriegsdenkmal Infanterieregiment 73",
+            "coordinates": [
+              9.7544343,
+              52.3889533
+            ]
+          },
+          {
+            "name": "Waldersee-Denkmal",
+            "coordinates": [
+              9.7552163,
+              52.3848246
+            ]
+          },
+          {
+            "name": "Block der Frauen",
+            "coordinates": [
+              13.4050723,
+              52.5210717
+            ]
+          },
+          {
+            "name": "Schilldenkmal",
+            "coordinates": [
+              10.5415382,
+              52.2564654
+            ]
+          },
+          {
+            "name": "Karl-Liebknecht-Denkmal",
+            "coordinates": [
+              13.3412768,
+              52.5124602
+            ]
+          },
+          {
+            "name": "Rosa-Luxemburg-Denkmal",
+            "coordinates": [
+              13.3433631,
+              52.5089257
+            ]
+          },
+          {
+            "name": "Rousseau-Säule",
+            "coordinates": [
+              13.3578677,
+              52.5123281
+            ]
+          },
+          {
+            "name": "Königin Luise",
+            "coordinates": [
+              13.3645501,
+              52.5108044
+            ]
+          },
+          {
+            "name": "Beethoven-Haydn-Mozart-Denkmal",
+            "coordinates": [
+              13.370336,
+              52.5137454
+            ]
+          },
+          {
+            "name": "Kriegsdenkmal Reiterregiment 13",
+            "coordinates": [
+              9.7627773,
+              52.3865789
+            ]
+          },
+          {
+            "name": "Albrecht von Roon",
+            "coordinates": [
+              13.3491608,
+              52.5153179
+            ]
+          },
+          {
+            "name": "Helmuth Karl Bernhard von Moltke",
+            "coordinates": [
+              13.350644,
+              52.5154443
+            ]
+          },
+          {
+            "name": "Johann Wolfgang von Goethe",
+            "coordinates": [
+              13.3763737,
+              52.5137982
+            ]
+          },
+          {
+            "name": "Sowjetischer Soldat",
+            "coordinates": [
+              13.3719345,
+              52.5166193
+            ]
+          },
+          {
+            "name": "Schiller-Denkmal",
+            "coordinates": [
+              12.376731,
+              51.3366983
+            ]
+          },
+          {
+            "name": "Lortzing-Denkmal",
+            "coordinates": [
+              13.3575364,
+              52.5128161
+            ]
+          },
+          {
+            "name": "Friedrich II",
+            "coordinates": [
+              9.4963952,
+              51.313025
+            ]
+          },
+          {
+            "name": "Ez-Chaim-Synagoge",
+            "coordinates": [
+              12.3696715,
+              51.3386848
+            ]
+          },
+          {
+            "name": "Runenstein",
+            "coordinates": [
+              10.5314097,
+              52.2607868
+            ]
+          },
+          {
+            "name": "Denkmal für Joseph de Ponts",
+            "coordinates": [
+              8.1120041,
+              49.1945996
+            ]
+          },
+          {
+            "name": "Eilhard Mitscherlich",
+            "coordinates": [
+              13.39461,
+              52.5185729
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "swimming pools in Berlin",
+        "area": "Berlin",
+        "entities": [
+          {
+            "name": "Lärchenbad",
+            "coordinates": [
+              13.400992,
+              52.5886514
+            ]
+          },
+          {
+            "name": "Schwimmhalle im Freizeitforum Marzahn",
+            "coordinates": [
+              13.5556372,
+              52.5469649
+            ]
+          },
+          {
+            "name": "Sommerbad",
+            "coordinates": [
+              13.4701628,
+              52.4275486
+            ]
+          },
+          {
+            "name": "Die Schwimmerei",
+            "coordinates": [
+              13.3973407,
+              52.387366
+            ]
+          },
+          {
+            "name": "Aquaphine",
+            "coordinates": [
+              13.4410281,
+              52.5445125
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "swimming pools around Lichtenberg",
+        "area": "Lichtenberg",
+        "entities": [
+          {
+            "name": "Sporthalle",
+            "coordinates": [
+              11.7236183,
+              50.3793319
+            ]
+          },
+          {
+            "name": "Frauenfitness balance",
+            "coordinates": [
+              13.5345727,
+              52.5106334
+            ]
+          },
+          {
+            "name": "Turnhalle Lichtenberg",
+            "coordinates": [
+              14.2569467,
+              48.3597954
+            ]
+          },
+          {
+            "name": "Praxis für Yoga und Heilung",
+            "coordinates": [
+              7.339311,
+              50.7428636
+            ]
+          },
+          {
+            "name": "Padel Berlin",
+            "coordinates": [
+              13.4740445,
+              52.5077783
+            ]
+          },
+          {
+            "name": "Tio Tio",
+            "coordinates": [
+              13.4733216,
+              52.5041172
+            ]
+          },
+          {
+            "name": "Segelschule Pura Vida",
+            "coordinates": [
+              13.4779791,
+              52.4974864
+            ]
+          },
+          {
+            "name": "Ahoi Ostkreuz",
+            "coordinates": [
+              13.4748493,
+              52.4998916
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "query": "cinemas near Prenzlauer Berg",
+        "area": "Prenzlauer Berg",
+        "entities": [
+          {
+            "name": "Theater Rambazamba",
+            "coordinates": [
+              13.4136365,
+              52.5399039
+            ]
+          },
+          {
+            "name": "Volksbühne im Prater",
+            "coordinates": [
+              13.4107279,
+              52.5398598
+            ]
+          },
+          {
+            "name": "Ballhaus Ost",
+            "coordinates": [
+              13.4149784,
+              52.5430767
+            ]
+          },
+          {
+            "name": "Theater o.N.",
+            "coordinates": [
+              13.4162235,
+              52.5349848
+            ]
+          },
+          {
+            "name": "bat-Studiotheater",
+            "coordinates": [
+              13.418434,
+              52.5318164
+            ]
+          },
+          {
+            "name": "BühnenRausch",
+            "coordinates": [
+              13.4183206,
+              52.5514416
+            ]
+          },
+          {
+            "name": "Cosmic Comedy Club",
+            "coordinates": [
+              13.410003,
+              52.5298014
+            ]
+          },
+          {
+            "name": "Schaubude Berlin",
+            "coordinates": [
+              13.4389797,
+              52.540836
+            ]
+          },
+          {
+            "name": "Puppentheater Felicio",
+            "coordinates": [
+              13.4120357,
+              52.5505948
+            ]
+          },
+          {
+            "name": "Pfefferberg Theater",
+            "coordinates": [
+              13.411322,
+              52.531674
+            ]
+          },
+          {
+            "name": "Haus der Sinne",
+            "coordinates": [
+              13.4040123,
+              52.5490912
+            ]
+          },
+          {
+            "name": "halle tanzbühne berlin",
+            "coordinates": [
+              13.4072088,
+              52.5405804
+            ]
+          },
+          {
+            "name": "Lichtblick",
+            "coordinates": [
+              13.4077602,
+              52.5364987
+            ]
+          },
+          {
+            "name": "Filmtheater am Friedrichshain",
+            "coordinates": [
+              13.4302735,
+              52.5290306
+            ]
+          },
+          {
+            "name": "Kino Krokodil",
+            "coordinates": [
+              13.4195677,
+              52.5524434
+            ]
+          },
+          {
+            "name": "Kino in der Königstadt",
+            "coordinates": [
+              13.413028,
+              52.5294934
+            ]
+          },
+          {
+            "name": "Colosseum Filmtheater Berlin",
+            "coordinates": [
+              13.4130423,
+              52.5478942
+            ]
+          }
+        ]
+      },
+      "geometry": null
+    }
+  ]
+}
